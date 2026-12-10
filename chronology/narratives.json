@@ -461,13 +461,6 @@
   "evacuation": "580 civilians were taken by sea from Juniyah to Larnaca, Cyprus, on 24 June 1982 (reported exact for this lift, the only one described). Nationalities are not split.",
   "resolution": "The response posture was relaxed on 20 July 1982; other sources end it on 22 or 26 July."
  },
- "res_1982_lbn_plo": {
-  "cause": "The siege of West Beirut ended in an agreement for Palestinian fighters to leave Lebanon under the supervision of a multinational force.",
-  "military": "Completed, as security and direct support. About 800 US Marines went ashore at Beirut port on 25 August 1982 alongside about 800 French and 400 Italian troops. The evacuees travelled by commercial sea and air transport and by land, not by US military lift.",
-  "force": "Permissive, as the Marine Corps history describes it. US forces fired no shots: the battalion commander states that the Marines carried out the whole operation without inserting magazines or chambering rounds (a sourced statement that the table marks as partial). No source read reports US military deaths, injuries or hostile fire against US forces; these are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "6,436 Palestinians passed through the Marine checkpoint at the port from 25 August to 1 September 1982 (a documented subtotal). Earlier departures and those overland to Syria are not included. None is American.",
-  "resolution": "The Marines sailed on 10 September 1982. The later peacekeeping deployment is outside this event."
- },
  "crs_1983_grd": {
   "cause": "The government of Grenada collapsed in violence in mid-October 1983. On 19 October the Joint Chiefs issued a warning order for possible assistance in evacuating US citizens, among them several hundred medical students.",
   "military": "Completed (Urgent Fury). The amphibious ready group and the USS Independence battle group turned toward Grenada late on 20 October. A Navy-led joint task force with the USS Independence battle group, an amphibious ready group, Army Rangers, the 82d Airborne Division, Marines and Air Force airlift landed on 25 October.",
@@ -1115,7 +1108,7 @@
  "res_2019_irq": {
   "cause": "Militia members and supporters attacked the US Embassy compound in Baghdad on 31 December 2019.",
   "military": "Security support, not an evacuation. About 100 Marines of a crisis-response task force were flown in from Kuwait by MV-22 the same day.",
-  "force": "The compound's perimeter facilities were damaged. No source read reports US military deaths or hostile fire against US forces; both are coded as none by default, an assumption that is not confirmed. US military injuries are not coded: a press report of an injury in a rocket attack on the embassy in January 2020 was seen but not read; the cell stays open until that report is found. US forces fired shots, tear gas only: American guards fired tear gas at the embassy on 31 December 2019, and tear gas counts under the author's ruling.",
+  "force": "The compound's perimeter facilities were damaged. US forces were fired upon: the embassy compound was hit by mortars or rockets on the night of 26 January 2020. The table codes US military injuries 1 from that attack: one US national, not military, was slightly injured and returned to work; the Central Command commander said no service members were hurt. US forces fired shots, tear gas only: American guards fired tear gas at the embassy on 31 December 2019, and tear gas counts under the author's ruling. No source read reports US military deaths; this is coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No evacuation is inferred and there is no total.",
   "resolution": "The reinforcement was still in place on 31 January 2020; its end is not established."
  },
