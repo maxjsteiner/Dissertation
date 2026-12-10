@@ -19,8 +19,7 @@ How to read the entries:
 
 - US military deaths, injuries, "fired upon" and "fired shots": where no source
   read reports any, the table codes none by default. This is an assumption, not
-  a confirmed zero; the entries say so, and the web page marks those values with
-  an asterisk. A few cells stay uncoded where a scope question is open.
+  a confirmed zero, and each entry says so. A few cells stay uncoded where a scope question is open.
 - For other fields, a dash on the page or "not recorded in the sources read"
   means the field is blank in the table. A blank is never a zero.
 - Totals carry the table's qualifier (lower bound, subtotal, derived, sources
