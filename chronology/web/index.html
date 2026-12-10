@@ -157,6 +157,7 @@ footer{grid-column:1/-1;border-top:1px solid var(--rule);padding:18px 0 40px;col
         <li>US deaths, US injuries, fired upon and fired shots follow the author's default rule of 9 December 2026: where no source read reports a death, injury or fire for an Included event, the field is coded 0 or No by default. These values are assumed, not confirmed; the account under "Casualties and force used" says which values are defaults and which come from a source. A dash in these four fields means the evidence mentions casualties or fire but whether they belong to the event is a scope question still open with the author; the entry text says what the evidence mentions.</li>
         <li>The total counts everyone moved through the coordinated operation, of any nationality, by military or government-arranged civilian transport. The force itself is not counted.</li>
         <li>Each total carries the table's qualifier, such as lower bound, subtotal, derived, or sources conflict. Estimates are labelled as estimates and are never the sourced total.</li>
+        <li>Troops, ships and aircraft involved count the US forces that took part over the whole operation, not the most present at one time. Forces kept at their home stations and only placed on alert are not counted. Where only a single-day figure is known, it is a lower bound.</li>
         <li>Maps use present-day borders and mark the crisis country. Where US-arranged transport moved evacuees, the map draws each route from the place evacuees boarded (filled square) to the first place they were landed (open circle); onward travel is not drawn. A numbered badge marks each serial when there is more than one. Sea routes are drawn through open water from port to port, as the shortest water path and not the track actually sailed; a river port is joined to the coast by a straight line. A line is solid when a source names both ends and dashed when either end is inferred. A far destination is shown as an arrow at the map edge. Ship positions are approximate. Maps of short local routes zoom in. The list under the map names each point: APOE and APOD are the air ports of embarkation and debarkation, SPOE and SPOD the sea ports, HLZ a helicopter landing zone.</li>
         <li>Officials’ concerns and Complications list what US government, diplomatic or military officials worried about regarding the evacuation, and what went wrong or made it harder. Each item is drawn from a source in the evidence; hover over an item to see which source it comes from. An event with no list has none in the sources read, which does not mean there were none.</li>
       </ul>
@@ -395,7 +396,7 @@ function scaleBlock(e){
   return s+'</div>';
 }
 function figs(e){
-  var rows=[["Americans",e.us],["US military lift",e.mil],["Peak troops",e.troops],["Peak ships",e.ships],["Peak aircraft",e.aircraft],
+  var rows=[["Americans",e.us],["US military lift",e.mil],["Troops involved",e.troops],["Ships involved",e.ships],["Aircraft involved",e.aircraft],
             ["US deaths",e.deaths,e.deathsQ,1],["US injuries",e.injuries,e.injuriesQ,1],["Fired upon",e.firedUpon,e.firedUponQ,1],["Fired shots",e.firedShots,e.firedShotsQ,1]];
   return '<dl class="figs">'+rows.map(function(r){
     var v=fmt(r[1]);

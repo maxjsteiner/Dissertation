@@ -19,7 +19,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BUILD = "neo-recheck-2026-12-10-press4"
+BUILD = "neo-recheck-2026-12-10-forces"
 EVENTS = os.path.join(HERE, "..", BUILD, "events.csv")
 OUT = os.path.join(HERE, "NEO_evacuations_chronology.docx")
 DOC_DATE = "10 December 2026"
@@ -81,14 +81,14 @@ PARTS = [("cause", "Cause"), ("military", "Military involvement"), ("force", "Ca
 
 
 def table_line(r):
-    """Staging country, safe haven and peak US forces, quoted from the table; None if all blank."""
+    """Staging country, safe haven and US forces involved, quoted from the table; None if all blank."""
     bits = []
     for col, lab in (("Staging country", "Staging"), ("Safe haven", "Safe haven")):
         v = r[col].strip()
         if v: bits.append(f"{lab}: {v.rstrip('.')}.")
     pk = [f"{int(r[c]):,} {w}" for c, w in (("Peak US troops", "troops"), ("Peak US ships", "ships"),
                                             ("Peak US aircraft", "aircraft")) if r[c].strip()]
-    if pk: bits.append("Peak US forces: " + ", ".join(pk) + ".")
+    if pk: bits.append("US forces involved: " + ", ".join(pk) + ".")
     return " ".join(bits) or None
 
 
@@ -284,7 +284,7 @@ def build(events, N, RX):
         "The total counts everyone moved through the coordinated operation, by military or government-arranged civilian transport, of any nationality. The force itself, including Marine guards, is not counted. Where a source separates the number carried on US military transport, the entry gives it.",
         "The line under each heading gives the execution class in plain words: a completed evacuation or lift, a standby with no US lift, security support to a post, support to another party's evacuation, or an attempt that was aborted.",
         "Four flags mark special types of event, and the entry says so: military-dependent departures from US bases or US-run zones, rescues of detained Americans, head-of-state extractions, and refugee or mass lifts.",
-        "Where the table records them, the staging country, safe haven and peak US troops, ships and aircraft are given in a closing \"From the table\" line, quoted as the table has them.",
+        "Where the table records them, the staging country, safe haven and US troops, ships and aircraft are given in a closing \"From the table\" line, quoted as the table has them. By the author's ruling of 10 December 2026 these three figures count the forces involved over the whole operation, not the most present at one time; forces kept at their home stations and only placed on alert are not counted. Where only a single-day figure is known it is a lower bound. The table's columns still carry the old name \"Peak\".",
         "\"Officials’ concerns\" and \"Complications\" list what US government, diplomatic or military officials worried about regarding the evacuation, and what went wrong or made it harder. Each item is drawn from a source in the evidence. An entry with no such list has none in the sources read, which does not mean there were none.",
         "\"Routes\" lists each serial where US-arranged transport moved evacuees: the mode, the place evacuees boarded and the first place they were landed. A place marked \"(inferred)\" is not named in a source. Onward travel is not listed.",
         "Review events are not part of the accepted set; they follow the main chronology with the reason each is under review. Excluded rows are listed last with the reason for exclusion.",
