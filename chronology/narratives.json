@@ -1115,7 +1115,7 @@
  "res_2019_irq": {
   "cause": "Militia members and supporters attacked the US Embassy compound in Baghdad on 31 December 2019.",
   "military": "Security support, not an evacuation. About 100 Marines of a crisis-response task force were flown in from Kuwait by MV-22 the same day.",
-  "force": "The compound's perimeter facilities were damaged. No source read reports US military deaths or hostile fire against US forces; both are coded as none by default, an assumption that is not confirmed. US military injuries are not coded: a press report of an injury in a rocket attack on the embassy in January 2020 was seen but not read. Whether US forces fired shots is not coded: American guards fired tear gas at the embassy, and whether tear gas counts as a shot is open with the author.",
+  "force": "The compound's perimeter facilities were damaged. No source read reports US military deaths or hostile fire against US forces; both are coded as none by default, an assumption that is not confirmed. US military injuries are not coded: a press report of an injury in a rocket attack on the embassy in January 2020 was seen but not read; the cell stays open until that report is found. US forces fired shots, tear gas only: American guards fired tear gas at the embassy on 31 December 2019, and tear gas counts under the author's ruling.",
   "evacuation": "No evacuation is inferred and there is no total.",
   "resolution": "The reinforcement was still in place on 31 January 2020; its end is not established."
  },

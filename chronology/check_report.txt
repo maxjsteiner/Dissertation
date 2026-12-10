@@ -3,4 +3,4 @@ Errors: 0
 Warnings: 0
 Document: 166 Included entries, 17 Review, 11 Excluded
 Read back: 166 entry headings; 166 ids in meta lines, each Included id exactly once: True
-Words: 59545
+Words: 59724
