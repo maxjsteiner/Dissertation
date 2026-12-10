@@ -9,7 +9,7 @@
  "sg_1948_isr": {
   "cause": "The British Mandate in Palestine ended, Israel declared independence on 15 May 1948 and Arab forces invaded. The US had lent three destroyers to the UN mediator for the truce.",
   "military": "Completed. The forces recorded are the escort carrier USS Palau and the attack cargo ship USS Marquette as the lift ships, the destroyers USS Putnam, USS Henley and USS Owens in Haifa harbour under the Mediator's orders, and US military aircraft that flew observers to Beirut. USS Putnam became the first US Navy ship to fly the UN flag.",
-  "force": "No source read reports US military deaths, hostile fire against US forces or shots fired by them; these are coded as none by default, an assumption that is not confirmed. US military injuries are not coded: US truce observers were among the casualties of the truce observation before the evacuation, and whether they count is a scope question open with the author.",
+  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them during the evacuation; all four are coded as none by default, an assumption that is not confirmed. A US Marine truce observer was wounded on 3 July 1948, before the evacuation; by the author's ruling, casualties of the events that led to an evacuation are noted but not counted.",
   "evacuation": "USS Putnam took the UN team off from Haifa on 23 July 1948. The size and nationalities of the team are not recorded, so there is no total. The State Department record has no document on this lift; it shows UN observers being withdrawn on 7-9 July when the first truce ran out, and press reports of 8-9 July have UN staff taken aboard the Palau and the Marquette at Haifa. Whether that was an earlier lift of the same mission or a separate event is not settled.",
   "resolution": "Onward movement of the team is not described in the sources read."
  },
@@ -22,8 +22,8 @@
  },
  "res_1948_pse_jerusalem": {
   "cause": "The 1948 Arab-Israeli war; the US Consul General in Jerusalem had been killed by sniper fire in May.",
-  "military": "Security support, not an evacuation. A provisional Marine consular guard of 13 Marines was detached from USS Kearsarge, then at Tripoli, to protect the Consulate General. One secondary source adds 42 sailors from October 1948. The sources disagree on the date: 18 July 1948 (Marine Corps chronology) or 18 June (Siegel).",
-  "force": "The city was an active war zone. No source read reports US military deaths, hostile fire against US forces or shots fired by them; these are coded as none by default, an assumption that is not confirmed. US military injuries are not coded: a consular guard was wounded, but the sources do not show whether he was a Marine, and the question is open with the author.",
+  "military": "Security support, not an evacuation. A provisional Marine consular guard of 13 Marines was detached from USS Kearsarge, then at Tripoli, to protect the Consulate General. One secondary source adds 42 sailors from October 1948. The sources disagree on the date: 18 July 1948 (Marine Corps chronology) or 18 June (Siegel). On 7 October 1948 the Secretary of Defense told the President he was raising the guard from 13 to 40; the table's peak of 40 troops is that ordered strength, and its arrival is not confirmed.",
+  "force": "The city was an active war zone. The table codes US military injuries 1 (a lower bound): a consular guard, not shown to be military, was wounded by gunfire on the way to Kalandia airfield on 7 August 1948, and is counted as US government personnel under the author's ruling. No source read reports US military deaths, hostile fire against US forces as such or shots fired by them; these are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No evacuation is recorded and there is no total.",
   "resolution": "The end of the deployment is not established. A permanent Marine guard for the Consulate General was formally organised on 3 January 1949."
  },
@@ -37,7 +37,7 @@
  "res_1950_prk_december_sealift": {
   "cause": "Chinese forces entered the Korean War and UN forces in north-east Korea were withdrawn by sea in December 1950. Korean civilians fled to the ports as the perimeter closed.",
   "military": "Completed. Navy Task Force 90 (amphibious) and Task Force 95 (blockade and escort) lifted the withdrawing force with naval gunfire covering a defended perimeter. Force peaks are not stated in the sources read.",
-  "force": "The environment was hostile on the facts stated: USS Charles S. Sperry was hit by a shore battery at Songjin. Whether US forces were fired upon is not coded: the Army history reports mortar and artillery fire on the Hungnam perimeter troops, while Navy accounts say there was no enemy interference. Whether US forces fired shots is not coded: naval gunfire supported the evacuation throughout, and whether that counts is open with the author. US military deaths and injuries are not coded: 2 men were killed and 21 wounded in an accidental ammunition dump explosion on 24 December 1950 during the final embarkation, and others were injured in a fire on 21 December; whether these count is open with the author.",
+  "force": "The environment was hostile on the facts stated: USS Charles S. Sperry was hit by a shore battery at Songjin. US forces were fired upon: the Army history reports mortar and artillery fire on the Hungnam perimeter troops on 23 December 1950, though Navy accounts say there was no enemy interference. US forces fired shots: naval gunfire supported the evacuation throughout. Both count under the author's ruling that a covering force is part of the event. The table codes US military deaths 2 and US military injuries 21 (a lower bound), from an accidental ammunition dump explosion on 24 December 1950 during the final embarkation; accidents count under the author's ruling. A fire on 21 December also injured several soldiers, with no count given.",
   "evacuation": "About 91,000 Korean civilians were carried from Hungnam by Task Force 90 shipping between 10 and 24 December 1950 (an approximate subtotal). The withdrawing UN force is not counted. Estimate, not a sourced figure: 91,000 to 98,000, best 98,000, adding 7,000 lifted from Wonsan. Flagged as a refugee or mass lift.",
   "resolution": "Embarkation ended on 24 December 1950 and the port was abandoned. Civilians were landed in South Korea."
  },
@@ -57,7 +57,7 @@
  },
  "res_1954_vnm_passage": {
   "cause": "The Geneva accords of July 1954 divided Vietnam and allowed civilians to move between zones. The French had neither the transport nor the organisation to move those who wished to leave the north, and France and the Diem government asked for US shipping in early August.",
-  "military": "Completed. Navy Task Force 90 under Rear Admiral Sabin, with Marines and the Military Sea Transportation Service, carried people from Haiphong to the south. Sources give 74 ships (Navy history) or 109 ships and craft (Siegel).",
+  "military": "Completed. Navy Task Force 90 under Rear Admiral Sabin, with Marines and the Military Sea Transportation Service, carried people from Haiphong to the south. The table codes a peak of 41 ships, a press figure of 20 August 1954 for the American ships sent to Haiphong. Other sources give 51 at the start of the lift, 74 (Navy history) or 109 ships and craft (Siegel).",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "About 310,000 people were carried by US Navy ships between 17 August 1954 and 18 May 1955 (approximate), civilians and French Union military personnel. The movement south by all means was 760,000 to 1 million and is not the US figure. Flagged as a refugee or mass lift.",
   "resolution": "The operation ended on 18 May 1955 when the period for free movement under the accords closed."
@@ -85,16 +85,16 @@
  },
  "res_1956_isr": {
   "cause": "The Suez War; part of the same four-country evacuation decided in Washington on 28 October 1956.",
-  "military": "Completed. Two Sixth Fleet ships, USS Burdo and USS Harlan R. Dickson, loaded at Haifa. Air Force 322d Air Division transports from Athens and Adana, with some Navy planes, flew from Tel Aviv; 24 transports served the whole Suez airlift.",
+  "military": "Completed. Two Sixth Fleet ships, USS Burdo and USS Harlan R. Dickson, loaded at Haifa. Air Force 322d Air Division transports from Athens and Adana, with some Navy planes, flew from Tel Aviv; 24 transports served the whole Suez airlift by the Air Force history. The table's peak of 40 aircraft is the State Department's \"some 40\" Air Force aircraft for the whole Suez evacuation, so it is approximate and an upper bound for Israel.",
   "force": "Some cargo planes could not land at Tel Aviv because of fighting. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "772 people had left Israel by 3 November 1956 (exact): 540 by air and 232 by sea. The sea evacuees went to Suda Bay and on to Naples, the air evacuees to Athens.",
+  "evacuation": "772 people had left Israel by 3 November 1956 (exact): 540 by air and 232 by sea. The sea evacuees went to Suda Bay and on to Naples, the air evacuees to Athens. All 772 are coded as carried by US military transport, by the author's decision; a State Department release supports a lower figure of 641.",
   "resolution": "The lift ended on 3 November 1956."
  },
  "res_1956_jor": {
   "cause": "The Suez War; Washington judged on 27 October 1956 that the greatest danger to Americans lay in Jordan.",
   "military": "Completed. US Air Force 322d Air Division transports flew from Amman as one leg of the Suez airlift.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "4 Americans were flown out of Amman to Beirut on US Air Force transports (reported exact). Dulles put the Americans in Jordan at about 350, so most left by other means or stayed.",
+  "evacuation": "4 Americans were flown out of Amman to Beirut on US Air Force transports (reported exact). Dulles put the Americans in Jordan at about 350, so most left by other means or stayed. A Washington newspaper of 30 October 1956 reported 276 Americans moved from Amman to Beirut without saying how. The author states that they went by land in a convoy the military arranged and flew on from Beirut by civil aircraft; they are not counted as carried by US forces.",
   "resolution": "Not recorded in the sources read."
  },
  "res_1956_syr": {
@@ -142,7 +142,7 @@
  "res_1958_cub_nicaro": {
   "cause": "The closing phase of Castro's campaign against the Batista government reached the US-owned nickel plant at Nicaro in eastern Cuba. On 23 October 1958 the State Department asked the Navy to evacuate US nationals from the port.",
   "military": "Completed. The fast transport USS Kleinsmith carried out the lift, with the carrier USS Franklin D. Roosevelt standing by farther out to sea as a covering force (at least two ships).",
-  "force": "Siegel records that the evacuation was conducted without incident, which the table reads as: US forces were not fired upon and fired no shots. No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed.",
+  "force": "Siegel records that the evacuation was conducted without incident. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
   "evacuation": "59 people were taken off at Nicaro on 24 October 1958 (exact, derived): 56 Americans and 3 others. The State Department record gives 55 dependants of American employees, a subtotal of the same lift.",
   "resolution": "The ship's sailing and release dates are not recorded in the sources read."
  },
@@ -156,7 +156,7 @@
  "sg_1960_cod": {
   "cause": "The Belgian Congo became independent on 30 June 1960. Elements of the army mutinied within days and widespread disorder followed; by 8 July the embassy in Leopoldville had Americans confined to their houses.",
   "military": "Completed. The US Air Force (322d Air Division and the Military Air Transport Service) flew the evacuation, named Safari and then New Tape, from 8 July 1960. The carrier USS Wasp with a Marine company was sent to stand by.",
-  "force": "No source read reports US military deaths or shots fired by US forces; both are coded as none by default, an assumption that is not confirmed. US military injuries are not coded: eight Air Force crewmen were beaten at Stanleyville and a loadmaster was injured in an accident, and whether these count is open with the author. Whether US forces were fired upon is not coded: US aircraft were hit by ground fire on rescue sorties on 18 and 23 July 1960, and whether this counts for the event is open with the author.",
+  "force": "US forces were fired upon: US Army and Air Force aircraft were hit by ground fire on rescue sorties on 18 and 23 July 1960. The table codes US military injuries 9 (a lower bound): eight Air Force crewmen were beaten by Congolese troops at Stanleyville on 27 August 1960, and a loadmaster was injured in an accident in July. No source read reports US military deaths or shots fired by US forces; both are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "2,540 people were flown out (exact header figure; the text says more than 2,500), at least 300 of them Americans. The number carried on US military aircraft is coded as more than 2,540 (a strict lower bound). They went to Brussels, to US air bases in France and West Germany, and to UN stations in Libya, Ghana, Nigeria and Senegal.",
   "resolution": "The refugee flights ended on 3 October 1960. US ships and aircraft went on to support the UN force in the Congo until July 1963."
  },
@@ -164,14 +164,14 @@
   "cause": "The Cuban Missile Crisis. In every planning paper from 16 October 1962 the removal of dependants from the naval base at Guantanamo Bay was a settled corollary of acting against Cuba.",
   "military": "Completed. Four Navy ships (USNS Upshur, USS Duxbury Bay, USS Hyades and USS Desoto County) and aircraft from Leeward Point carried the evacuees while the base was reinforced.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "2,430 dependants and civilian employees left by sea on 22 October 1962, all under way before 5 p.m. (a derived subtotal; a conflicting figure exists for one ship, and those who left by air are not counted). They were landed in the Norfolk area. Flagged as a military-dependent departure from a US base.",
+  "evacuation": "At least 2,800 dependants and civilian employees left on 22 October 1962 (a lower bound, from a press report of a US spokesman). A derived subtotal for the ships is lower, 2,430, all under way before 5 p.m.; a conflicting figure exists for one ship. They were landed in the Norfolk area. Flagged as a military-dependent departure from a US base.",
   "resolution": "The first dependants had returned to the base by 31 December 1962."
  },
  "sg_1963_hti": {
   "cause": "A worsening crisis under the Duvalier government: a reported plot in April 1963, a confrontation with the Dominican Republic, and mounting tension through early May.",
   "military": "Standby, with civilian departures recorded. A carrier group built on USS Shangri-La and an amphibious force led by USS Boxer, with a Marine expeditionary unit embarked, stood off Haiti to cover the evacuation. There was no landing. A 30-man Marine training force had been withdrawn on 29 April.",
   "force": "Haiti agreed to the evacuation and promised protection of foreigners. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "The total is 180, a derived lower bound: 100 official dependants on the first flight to Miami on 8 May 1963 and about 80 on a scheduled flight the same day (a press figure). All left by civil aircraft; no source read shows anyone carried by US forces. One line of sources says Navy ships evacuated 2,279 civilians on 8 May; this is unconfirmed and is not in the total. Estimate, not a sourced figure: best 280, adding a second group due out on 9 May.",
+  "evacuation": "The total is 180, a derived lower bound: 100 official dependants on the first flight to Miami on 8 May 1963 and about 80 on a scheduled flight the same day (a press figure). All left by civil aircraft; no source read shows anyone carried by US forces. One line of sources says Navy ships evacuated 2,279 civilians on 8 May; this is unconfirmed and is not in the total. Estimate, not a sourced figure: best 280, adding a second group due out on 9 May. Americans evacuated are coded as about 220, the number expected to leave (a press figure); 195 were reported out on 8 May.",
   "resolution": "The naval force left on 23 May 1963. Relations with Haiti were resumed on 3 June."
  },
  "sg_1963_vnm": {
@@ -185,13 +185,13 @@
   "cause": "A rebel movement overthrew the government of Zanzibar on 12 January 1964.",
   "military": "Completed. One destroyer, USS Manley, carried out the lift.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "90 people were taken from Zanzibar to Dar es Salaam on 13 January 1964 (reported; sources conflict): 54 Americans and 36 nationals of other countries.",
+  "evacuation": "83 people were taken from Zanzibar to Dar es Salaam on 13 January 1964 (reported exact; sources conflict): 61 Americans and 22 nationals of other countries, by the State Department's figures. Siegel gives 90, of whom 54 were Americans. All 83 are coded as carried by US military transport.",
   "resolution": "The evacuees were landed in Tanganyika that night and the operation ended about 14 January."
  },
  "res_1964_pan": {
   "cause": "The flag riots of January 1964 along the boundary of the Panama Canal Zone. The President told a senator on 22 January that he was moving the dependants out.",
   "military": "Completed. Ten C-118 transports of the Military Air Transport Service flew 25 missions from Howard Air Force Base.",
-  "force": "US military deaths and injuries are not coded: three or four US soldiers were killed and others injured in the riots before the airlift, and whether the riots count for this event is open with the author. Whether US forces were fired upon or fired shots is not coded for the same reason: there was sniper fire at US troops on the Zone border before the airlift, and US troops fired at the snipers.",
+  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them during the airlift, which began on 14 January 1964; all four are coded as none by default, an assumption that is not confirmed. The riots of 9-12 January that led to it are noted but not counted, by the author's ruling: three or four US soldiers were killed and 34 or more wounded, snipers shot at US troops on the Zone border, and the troops shot back.",
   "evacuation": "1,535 US nationals (660 adults and 875 children) were flown to Charleston and Andrews Air Force Bases between 14 January and 9 February 1964 (exact). It was a voluntary return of dependants from US-run territory. Flagged as a military-dependent departure.",
   "resolution": "The airlift ended on 9 February 1964."
  },
@@ -219,14 +219,14 @@
  "res_1965_vnm_dependents": {
   "cause": "After the attack on the US base at Pleiku in February 1965, President Johnson ordered US dependants out of South Vietnam before widening the war. The Saigon mission had resisted the move for months.",
   "military": "Completed. Most dependants left on contract airliners; US Air Force C-130s and C-54s carried part, with an aerial port squadron working at Tan Son Nhut.",
-  "force": "A State Department newsletter says the evacuation went off without a hitch and was wrapped up without incident, which the table reads as: US forces were not fired upon and fired no shots. No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed.",
+  "force": "A State Department newsletter says the evacuation went off without a hitch and was wrapped up without incident. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
   "evacuation": "1,610 people were ordered out (reported), about 1,600 of them Americans; 1,456 had left by noon on 16 February. 376 went on Air Force aircraft (reported). Departures ran from 9 February to 9 March 1965, to the United States, Manila, Bangkok and Hong Kong. Flagged as a military-dependent departure.",
   "resolution": "The evacuation was complete on 9 March 1965."
  },
  "crs_1965_dom": {
   "cause": "Civil war broke out in Santo Domingo on 24 April 1965. The embassy reported on 25 April that a landing might be needed to protect American lives and conduct evacuations.",
   "military": "Completed. An amphibious squadron led by USS Boxer was ordered to stand off the coast on 24 April. Marines went ashore on 28 April and Army troops arrived by air on 30 April. The evacuation merged into the wider intervention, whose strength ashore peaked on 17 May at 7,958 Marines, 14,889 soldiers and 1,000 airmen.",
-  "force": "US forces were fired upon and fired shots (documented incidents); there was a shooting incident at the evacuation hotel on 27 April. US military deaths and injuries are not coded: the sources give 18 to 27 US dead and 15 to 172 wounded for the intervention as a whole, with no figure for the evacuation itself.",
+  "force": "US forces were fired upon and fired shots (documented incidents); there was a shooting incident at the evacuation hotel on 27 April. By the author's ruling the casualties are those of the whole intervention, April 1965 to September 1966, which the sources do not separate for the evacuation: US military deaths 27 and US military injuries 172 (reported; sources conflict, with shorter-period totals of 18 to 24 dead and 15 to 156 wounded).",
   "evacuation": "About 6,500 people of 46 nations between 27 April and mid-May 1965 (approximate; sources conflict). About 2,400 were removed by the amphibious force by 30 April, including 684 by helicopter to USS Boxer on the night of 28 April. Evacuees went to San Juan.",
   "resolution": "Evacuation was still continuing on 6 May; the date it ended was not found. An inter-American force began arriving on 14 May."
  },
@@ -234,7 +234,7 @@
   "cause": "The Indo-Pakistani war broke out in the first week of September 1965.",
   "military": "Completed. Two Middle East Force ships left Bahrain for Karachi on 11 September as a contingency force. Air Force transports flew the evacuation, named Nice Way in West Pakistan and Elder Blow in East Pakistan; 14 aircraft were used across both.",
   "force": "The environment was uncertain on the facts stated: one lift was made in a truce window during an artillery bombardment. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "1,485 Americans (exact): 1,000 from West Pakistan and Kabul, and 485 from East Pakistan. Lifts ran from 15 to 21 September 1965, to Tehran and Istanbul and to Bangkok and Manila.",
+  "evacuation": "1,485 Americans (exact): 1,000 from West Pakistan and Kabul, and 485 from East Pakistan. Lifts ran from 15 to 21 September 1965, to Tehran, Istanbul, Kabul and Beirut from West Pakistan, and to Bangkok and Manila from East Pakistan.",
   "resolution": "The last lift was on 21 September 1965, shortly before the cease-fire."
  },
  "sg_1965_idn": {
@@ -281,7 +281,7 @@
  },
  "cna_1970_tto": {
   "cause": "The government of Trinidad and Tobago declared a state of emergency on 21 April 1970 in response to civil unrest and a mutiny of 80 troops.",
-  "military": "Standby only. The Caribbean Ready Group was ordered to sail to the vicinity on 22 April to prepare for evacuation operations.",
+  "military": "Standby only. The Caribbean Ready Group was ordered to sail to the vicinity on 22 April to prepare for evacuation operations. The table's peak of 30 aircraft is an approximate press figure for the helicopters aboard USS Guadalcanal.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No evacuation is recorded and there is no total.",
   "resolution": "The standby ended on 27 or 28 April 1970; the two sources differ by a day."
@@ -289,7 +289,7 @@
  "sg_1970_jor": {
   "cause": "On 9 June 1970 the Popular Front for the Liberation of Palestine seized 32 hostages in an Amman hotel, 14 of them Americans; there was also an attempt on King Hussein's life. Tension then flared in Beirut.",
   "military": "Standby only. The carrier USS Forrestal moved to the eastern Mediterranean from 11 June to give air cover for a possible evacuation by the amphibious ready group with a Marine battalion landing team embarked. Washington gave first priority to an evacuation under Red Cross auspices, with military support only if that failed.",
-  "force": "No source read reports US military injuries or shots fired by US forces; both are coded as none by default, an assumption that is not confirmed. US military deaths are not coded: the US assistant military attache was shot dead in Amman during the crisis, but he was not part of the standby force, and whether such cases count is open with the author. Whether US forces were fired upon is not coded: a Dutch wire report says the US embassy in Amman was fired on during the night of 10-11 June 1970; the embassy was not the standby force, and that scope question is also open.",
+  "force": "No source read reports US military deaths, injuries or shots fired by US forces in the standby window of 11-17 June 1970; these are coded as none by default, an assumption that is not confirmed. The US assistant military attache was shot dead in Amman on 10 June, the day before the window; by the author's ruling this is noted but not counted. Whether US forces were fired upon is not coded: a Dutch wire report says the US embassy in Amman was fired on during the night of 10-11 June 1970, and the cell is still open.",
   "evacuation": "No evacuation by US forces is recorded and there is no total. The State Department record shows a departure of Americans by other means under way on 11 June.",
   "resolution": "The situation in Jordan eased, Lebanon calmed on 15 June, and US forces returned to normal operations on 17 June 1970."
  },
@@ -317,7 +317,7 @@
  "crs_1974_cyp": {
   "cause": "A coup on Cyprus on 15 July 1974 was followed by the Turkish invasion on 20 July.",
   "military": "Completed. The Sixth Fleet amphibious force of five ships took part, with some 1,800 Marines on the helicopter carrier and 14 helicopters usable for evacuation; carrier groups were held in the area. Washington at first refused to move the force closer for fear the Soviet Union would misread it.",
-  "force": "Evacuees were not harassed; a road convoy from Nicosia moved under UN escort. US military deaths and injuries are not coded: four men were lost and others survived when a CH-53D crashed off USS Trenton on 19 July 1974, and whether the crash counts is open with the author. Whether US forces were fired upon is not coded: a mob fired at the US Embassy in Nicosia, where Marine guards were posted, within the coded period, and whether embassy guards count as forces of the event is open with the author. Whether US forces fired shots is not coded either; it is held with the fired-upon question.",
+  "force": "Evacuees were not harassed; a road convoy from Nicosia moved under UN escort. The table codes US military deaths 4 and US military injuries 2 (both lower bounds), from the crash of a CH-53D off USS Trenton on 19 July 1974; accidents count under the author's ruling. Four men were never recovered; the injuries figure is a reading of the source's \"two of whom subsequently recovered\". US forces were fired upon: a mob shot at the US Embassy in Nicosia, where Marine guards were posted, on 19 August 1974, killing Ambassador Davies; embassy guards count under the author's ruling. No source read reports shots fired by US forces; this is coded as none by default, an assumption that is not confirmed.",
   "evacuation": "752 people were brought aboard US ships (exact, derived): 498 Americans and 254 others. On 22 July Marine helicopters lifted 466 from Dhekelia to USS Coronado, and on 24 July 286 reached USS Trenton from Akrotiri by landing craft and British helicopters. They were landed at Beirut.",
   "resolution": "Sixth Fleet units stayed at high readiness through August and the last were released on 2 September 1974."
  },
@@ -338,7 +338,7 @@
  "cna_1975_eth2": {
   "cause": "Heavy fighting broke out in Asmara on 31 January 1975 between Eritrean guerrillas and Ethiopian troops, endangering the Americans who ran the US Navy communications station there.",
   "military": "Standby, with civilian departures recorded. A two-ship contingency force took position in the Red Sea on 3 February 1975.",
-  "force": "No source read reports US military deaths, injuries or shots fired by US forces; these are coded as none by default, an assumption that is not confirmed. Whether US forces were fired upon is not coded: stray rounds hit the Kagnew station and its officers' club, but those were resident US personnel, not the standby force, and the scope question is open with the author.",
+  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them in the coded window of 3-6 February 1975; all four are coded as none by default, an assumption that is not confirmed. Stray rounds hit the Kagnew station on 8-9 February and its officers' club on 31 January, both outside the window; these are noted but not counted.",
   "evacuation": "The civilians left by commercial airliner on 4 February 1975; US forces did not carry them (0 on US military transport, an exact derived figure). No headcount is recorded and there is no total.",
   "resolution": "The contingency force was released on 6 February 1975."
  },
@@ -401,7 +401,7 @@
  "crs_1976_lbn": {
   "cause": "The Lebanese civil war. The US ambassador was murdered in June 1976 and an overland convoy to Syria planned for 19 June was cancelled when the route was shelled. Washington had decided on 18 June against a military evacuation; President Ford switched to a sea lift on the evening of 19 June.",
   "military": "Completed (Fluid Drive). The evacuation force deployed on 26 March 1976. The dock landing ship USS Spiegel Grove lay three miles off Beirut and an unarmed landing craft went to the beach; Marines were embarked but did not land. The lift was presented as an administrative operation with PLO concurrence.",
-  "force": "Permissive in execution: the beach was secured by PLO and local forces and there were no incidents; US forces were not fired upon and fired no shots. No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed.",
+  "force": "Permissive in execution: the beach was secured by PLO and local forces, and the White House reported both lifts as carried out without incident. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
   "evacuation": "587 people in two Navy sea lifts (exact, derived; sources conflict): 279 on 20 June and 308 on 27 July 1976, all on US military transport, landed in Greece. Americans 276 (116 and 160 in the two lifts) and others 311, both derived from official figures; other sources give different counts, including about 150 Americans on 27 July alone. Another source totals 576. Estimate range: 563 to 587.",
   "resolution": "The carrier USS America was released on 2 August 1976; withdrawal of every element is not established."
  },
@@ -409,7 +409,7 @@
   "cause": "The Ethiopian military government ordered most of the US official presence out on 23 April 1977, after Washington moved to close the Kagnew communications station and end arms shipments.",
   "military": "Completed. Military Airlift Command C-141s and one contract DC-8 flew the lift through Athens.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "323 Americans were airlifted between 27 and 30 April 1977 (reported).",
+  "evacuation": "323 Americans were airlifted between 25 and 30 April 1977 (reported); the start date comes from a wire report that 85 left by military jet for Athens on 25 April, while the Air Force chronology dates the airlift from 27 April. A press report gives 326 as the number ordered out, six of whom were allowed to stay until 30 April.",
   "resolution": "The airlift ended on 30 April 1977 with the expelled US offices closed."
  },
  "crs_1978_cod": {
@@ -422,7 +422,7 @@
  "cna_1978_irn": {
   "cause": "The Iranian revolution. Disorder grew through late 1978, the Shah left in January 1979, and armed leftists briefly took over the US Embassy in Tehran on 14 February 1979.",
   "military": "Completed. Three Navy ships were held in the Gulf region from 6 December 1978 and a carrier group was kept near Singapore. Military Airlift Command flew evacuees from 8 December. On 11 February 1979 a standby force of six HH-53 and five HC-130 aircraft and a Marine detachment was ordered to Incirlik, with six C-141s on alert at Athens.",
-  "force": "No source read reports US military deaths; this is coded as none by default, an assumption that is not confirmed. Whether US forces were fired upon or fired shots, and US military injuries, are not coded: the embassy compound and its Marine guards came under fire on 14 February 1979, the guards fired back, and one Marine guard (two in the press) was wounded. Whether embassy guards count as forces of this event is open with the author.",
+  "force": "US forces were fired upon and fired shots: the embassy compound and its Marine guards were attacked on 14 February 1979, and the guards fired on the retreating attackers (the latter from oral-history recollections). Embassy guards count under the author's ruling. The table codes US military injuries 1 (a lower bound; sources conflict): one Marine guard was wounded according to two oral histories, two according to Time. No source read reports US military deaths; this is coded as none by default, an assumption that is not confirmed.",
   "evacuation": "About 10,340 people (approximate, derived; no source gives an all-means total): 5,801 Military Airlift Command passengers (reported exact, the military-carried figure), 4,099 on State-chartered Boeing 747s on 17-26 February 1979, and about 440 by sea in US Navy ships to Bahrain after transfer from British and commercial ships.",
   "resolution": "The evacuation ended on 26 February 1979 and the naval response about 1 March."
  },
@@ -471,21 +471,21 @@
  "crs_1983_grd": {
   "cause": "The government of Grenada collapsed in violence in mid-October 1983. On 19 October the Joint Chiefs issued a warning order for possible assistance in evacuating US citizens, among them several hundred medical students.",
   "military": "Completed (Urgent Fury). The amphibious ready group and the USS Independence battle group turned toward Grenada late on 20 October. A Navy-led joint task force with the USS Independence battle group, an amphibious ready group, Army Rangers, the 82d Airborne Division, Marines and Air Force airlift landed on 25 October.",
-  "force": "Hostile: the evacuation was carried out against armed opposition, including small arms, machine guns and anti-aircraft fire. US forces were fired upon and fired shots (documented incidents). US military deaths and injuries are not coded: 19 were killed and 116 wounded in Urgent Fury as a whole, including one Ranger wounded in the Grand Anse rescue, and the sources do not separate the evacuation.",
+  "force": "Hostile: the evacuation was carried out against armed opposition, including small arms, machine guns and anti-aircraft fire. US forces were fired upon and fired shots (documented incidents). By the author's ruling the casualties are those of the whole intervention, Operation Urgent Fury, which the sources do not separate for the evacuation: US military deaths 19 and US military injuries 116 (reported). One Ranger was wounded in the Grand Anse rescue.",
   "evacuation": "720 civilians were flown out between 26 and 30 October 1983 (exact, derived; sources conflict): 599 US citizens and 121 foreigners, to Charleston Air Force Base. The repatriation of 755 Cubans is not included.",
   "resolution": "All major objectives were secured by 27 October and the naval groups resumed their transit on 2 to 4 November 1983."
  },
  "res_1984_lbn_beirut": {
   "cause": "The Lebanese Army collapsed in west Beirut on 5-7 February 1984 amid heavy fighting and shelling.",
   "military": "Completed. The 22d Marine Amphibious Unit ran an evacuation control centre at the US and British embassy area on the Corniche. Marine CH-46 helicopters flew evacuees to the ships of Amphibious Squadron 4, with Cobra gunships airborne.",
-  "force": "An evacuee was hit by a stray bullet on 11 February. No source read reports US military injuries; this is coded as none by default, an assumption that is not confirmed. US military deaths are not coded: an officer of the Marine Amphibious Unit died of an accidental discharge on 8 February 1984, and whether that counts is open with the author. Whether US forces were fired upon or fired shots is not coded: there was fire at the airport and at Landing Zone Oriole during the evacuation period, and naval gunfire on 8-9 February, but those forces were already in Lebanon with the multinational force, and whether they count as forces of the evacuation is open with the author.",
+  "force": "An evacuee was hit by a stray bullet on 11 February. US forces were fired upon: the Marine positions at the airport came under fire on 7 February 1984, as did Marines unloading a helicopter at Landing Zone Oriole. US forces fired shots: USS New Jersey and USS Moosbrugger gave naval gunfire on 8-9 February. These forces were already in Lebanon with the multinational force and count as the covering force under the author's ruling. The table codes US military deaths 1: an officer of the Marine Amphibious Unit died of an accidental discharge on 8 February 1984; accidents count under the author's ruling. No source read reports US military injuries; this is coded as none by default, an assumption that is not confirmed.",
   "evacuation": "787 people had been moved to the ships and on to Larnaca by 11 February 1984 (reported): embassy dependants and staff from 7 February, then private US citizens and other nationals. Nationalities are not split.",
   "resolution": "An end date is not recorded. The Marines' own withdrawal to the ships later in February is not part of the count."
  },
  "res_1984_lbn_embassy_standby": {
   "cause": "The truck bombing of the US Embassy annex in East Beirut on 20 September 1984, followed by further threats.",
   "military": "Standby. Three Sixth Fleet ships were ordered off Lebanon on 21 September 1984 to give a sea-based contingency capability. Army special forces trainers secured the damaged embassy.",
-  "force": "US military deaths and injuries are not coded: 2 servicemen were killed and 3 wounded in the bombing of 20 September 1984 that caused the standby, and whether the attack that caused an operation counts is open with the author. Whether US forces were fired upon is not coded for the same reason. Whether US forces fired shots is not coded: embassy Marine guards fired at the bomb truck the day before the standby.",
+  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them during the standby, which began on 21 September 1984; all four are coded as none by default, an assumption that is not confirmed. The bombing of 20 September that caused it is noted but not counted, by the author's ruling: 2 servicemen were killed and 3 wounded, and embassy Marine guards shot at the bomb truck.",
   "evacuation": "No evacuation total is recorded. An oral history says spouses were then moved from Beirut to Cyprus and an injured officer was flown out.",
   "resolution": "The standby ended on 1 November 1984."
  },
@@ -527,7 +527,7 @@
  "res_1988_pan_security": {
   "cause": "The Noriega crisis: US indictments of General Noriega in February 1988 were followed by street violence in Panama.",
   "military": "Security support, not an evacuation. On 12 March 1988 the Secretary of Defense authorised a low-key security enhancement, and a second augmentation of 1,300 was announced on 1 April, bringing US forces in Panama to 12,000. About 1,970 troops were added in the two rounds, including military police, a Marine security platoon and rifle company, and Air Force base defence units. Southern Command was told to keep planning a non-permissive evacuation.",
-  "force": "The Joint Chiefs said there was no direct threat to US citizens at the time. None of the four force fields is coded, because whether the forces on security duty in Panama count as forces of this event is open with the author. Whether US forces were fired upon or fired shots is not coded: Marines reported fire from a ravine on 12 April 1988, disputed at the time, and returned fire, including mortar rounds. US military deaths and injuries are not coded: one Marine was killed by friendly fire on security duty, and eight soldiers were hurt in a helicopter collision not shown to be linked to the force.",
+  "force": "The Joint Chiefs said there was no direct threat to US citizens at the time. By the author's ruling the forces on security duty count. US forces were fired upon (disputed): Marines reported fire from a ravine at the Arraijan tank farm on 12 April 1988, which the Pentagon could not confirm. US forces fired shots: the Marines returned fire, including mortar rounds. The table codes US military deaths 1, a Marine shot by another Marine on security duty on 11 April 1988, and US military injuries 8 (a lower bound), soldiers hurt when two Army Black Hawks collided at Fort Sherman the same day; the link of the collision to the force is not shown. Both count by the author's ruling; Marines evacuated with malaria do not.",
   "evacuation": "No evacuation was ordered and there is no total.",
   "resolution": "An end date is not recorded; the reinforcement merged into the standing force in Panama."
  },
@@ -556,7 +556,7 @@
   "cause": "Supporters of General Aoun blockaded the US Embassy in East Beirut and threatened to take hostages. President Bush decided on 5 September 1989 to withdraw the mission.",
   "military": "Completed. US military helicopters of the Cyprus-Beirut embassy link lifted the staff from the compound. Their unit, type and number are not established.",
   "force": "There was heavy shelling in East Beirut at the time. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "About 29 people, the whole embassy including the ambassador, were flown to Cyprus on 6 September 1989 (approximate, a press report) and on to Frankfurt.",
+  "evacuation": "30 people, the ambassador and 29 staff, who made up the whole embassy, were flown to Cyprus on 6 September 1989 (reported exact) and on to Frankfurt.",
   "resolution": "The embassy was closed and Lebanese guards were left in charge of the compound."
  },
  "res_1989_phl": {
@@ -577,7 +577,7 @@
   "cause": "Idriss Deby overthrew President Habre of Chad at the start of December 1990. The US feared Deby would move against a US-supported force of Libyan opponents of Qadhafi in N'Djamena.",
   "military": "Completed. With Deby's agreement the US defence attache had the force disarmed, French troops gave perimeter security, and US Air Force C-141s flew the men out. The number of aircraft is not stated.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "The force was flown to Nigeria and then Zaire on about 7-8 December 1990. The number of people is not recorded, so there is no total. The source is one ambassador's oral history.",
+  "evacuation": "The force was flown to Nigeria and then Zaire on about 7-8 December 1990; the table dates the start to 6 December (approximate, from a secondary report that puts it \"by December 6\"). The number of people is not recorded, so there is no total. The source is one ambassador's oral history.",
   "resolution": "The lift was finished about 8 December 1990."
  },
  "cna_1991_som": {
@@ -625,7 +625,7 @@
  "crs_1991_cod": {
   "cause": "Widespread looting and rioting broke out in Kinshasa, Zaire, in late September 1991.",
   "military": "Completed (Quick Lift). A joint task force under an Air Force general used C-141s to carry Belgian troops into Kinshasa and French troops into the Central African Republic and to bring evacuees out. Peak US strength was 300 troops and no ships.",
-  "force": "Permissive, as the task force report describes it: US forces were not fired upon and fired no shots (read from a 'without incident' statement). No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed.",
+  "force": "Permissive, as the task force report describes it; a secondary case narrative says the evacuation went without incident. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
   "evacuation": "716 people were carried on US military aircraft (a documented subtotal; sources conflict), with evacuation flights on 27-28 September 1991. Air Force histories give higher rounded figures.",
   "resolution": "The airlift ended on 4 October 1991."
  },
@@ -639,7 +639,7 @@
  "crs_1992_sle": {
   "cause": "Military officers overthrew the government of Sierra Leone at the end of April 1992.",
   "military": "Completed (Silver Anvil). A European Command special operations task force deployed on 30 April 1992 with six aircraft at the peak, staging through Senegal, and an Army Special Forces security element.",
-  "force": "The security situation was described as uncertain, but the operation was carried out without incident: US forces were not fired upon and fired no shots. No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed.",
+  "force": "The security situation was described as uncertain, but the Special Operations Command history records a safe evacuation with no incidents. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
   "evacuation": "438 people were flown out on 3-4 May 1992 (reported exact; sources conflict), 260 of them Americans and 42 third-country nationals, to Senegal and Germany.",
   "resolution": "The mission was terminated on 15 May 1992."
  },
@@ -695,7 +695,7 @@
  "cna_1994_som": {
   "cause": "The closing of the US Liaison Office in Mogadishu in September 1994 as security in Somalia worsened.",
   "military": "Completed. A Marine security guard force of about 50 had protected the office since March 1994; the Navy carried out the withdrawal.",
-  "force": "No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed. Whether US forces were fired upon or fired shots is not coded: rounds were fired at the diplomats and their Marine escorts, and the Marines returned fire at the K-4 junction in January 1994; whether this counts for the event is open with the author.",
+  "force": "No source read reports US military deaths, injuries or shots fired by US forces during the withdrawal; these are coded as none by default, an assumption that is not confirmed. Marines returned fire at the K-4 junction in January 1994, eight months before the withdrawal; this is noted but not counted. Whether US forces were fired upon is not coded: rounds were fired at the diplomats and their Marine escorts, and the cell is still open.",
   "evacuation": "US government personnel were withdrawn by 15 September 1994. No sourced total is entered because the press figure of 80 includes the guard force. Estimate, not a sourced figure: 22 to 80.",
   "resolution": "The response is listed as ending on 17 September 1994."
  },
@@ -708,7 +708,7 @@
  },
  "crs_1996_lbr": {
   "cause": "Factional fighting broke out in Monrovia in April 1996 and Americans and others took refuge in the US Embassy compound.",
-  "military": "Completed (Assured Response). Forces deployed on 7-8 April 1996. Special operations helicopters flew evacuees to Freetown; airborne troops and then Marines of the USS Guam amphibious group guarded the embassy. Peaks recorded: 2,500 troops and 3 ships.",
+  "military": "Completed (Assured Response). Forces deployed on 7-8 April 1996. Special operations helicopters flew evacuees to Freetown; airborne troops and then Marines of the USS Guam amphibious group guarded the embassy. Peaks recorded: 2,939 troops and 5 ships.",
   "force": "US forces were fired upon and fired shots in isolated attacks on the embassy. US military injuries 3 (a lower bound from incident counts). No source read reports US military deaths; this is coded as none by default, an assumption that is not confirmed.",
   "evacuation": "2,444 people were evacuated between 9 April and 18 June 1996 (reported exact): 485 Americans and 1,959 others.",
   "resolution": "The final withdrawal from the embassy was on 3 August 1996."
@@ -800,7 +800,7 @@
  "nhhc_1998_ken": {
   "cause": "The bombing of the US Embassy in Nairobi on 7 August 1998.",
   "military": "Completed (Resolute Response). A joint task force deployed the same day and a security team arrived on 8 August. Military medical evacuation flights left about 40 and 70 hours after the bombing.",
-  "force": "No source read reports hostile fire against US forces or shots fired by them; both are coded as none by default, an assumption that is not confirmed. US military deaths and injuries are not coded: three service members were killed and a Marine guard was injured in the bombing that caused the operation, and whether the attack that caused an operation counts is open with the author.",
+  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them after the response force deployed; all four are coded as none by default, an assumption that is not confirmed. The embassy bombing of 7 August 1998 that caused the operation is noted but not counted, by the author's ruling: three service members were killed and a Marine guard was injured.",
   "evacuation": "Casualties were flown to Germany on about 9 and 10 August 1998. No count is recorded and there is no total. One source describes the response as medical and security assistance, so how far it was an evacuation of noncombatants is not settled.",
   "resolution": "One list ends the response on 18 October 1998."
  },
@@ -835,7 +835,7 @@
  "crs_1998_lbr": {
   "cause": "Fighting in Monrovia in September 1998 between government forces and supporters of a faction leader, Roosevelt Johnson, who took refuge at the US Embassy.",
   "military": "Direct support; no US carriage shown (Shadow Express). A 12 to 14 man special operations team reached the embassy on 21 September 1998. A 30-person standby force went to Freetown on 27 September with about half aboard the patrol craft USS Chinook off Monrovia, later joined by USS Firebolt (two ships).",
-  "force": "The source calls the environment uncertain. No source read reports US military deaths; this is coded as none by default, an assumption that is not confirmed. Whether US forces were fired upon or fired shots is not coded: before the deployment, Liberian forces fired into the embassy compound and Americans at the gate returned fire. US military injuries are not coded: two Americans, not military, were wounded before the deployment. Whether these count for this event is open with the author.",
+  "force": "The source calls the environment uncertain. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them after the deployment began on 20 September 1998; all four are coded as none by default, an assumption that is not confirmed. Events of 18-19 September are noted but not counted, by the author's ruling: Liberian forces shot into the embassy compound, Americans at the gate (not identified as military) returned fire, and two Americans, a contractor and an embassy staff member, were wounded.",
   "evacuation": "The Johnson party was flown out on 25 September 1998 on a State-arranged airlift. No count is recorded and there is no total.",
   "resolution": "The patrol craft stayed until 7 October and the team was home on 10 October 1998."
  },
@@ -877,7 +877,7 @@
  "res_2002_caf": {
   "cause": "A coup attempt in Bangui on 25 October 2002 was followed by a week of fighting.",
   "military": "Completed. A European Command security assessment team went to Bangui at the ambassador's request about 29-30 October 2002, and its mission became an evacuation on 30 October. The press reports an Air Force C-130.",
-  "force": "The State Department called the situation very uncertain. One account says the evacuation went without incident. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
+  "force": "The State Department called the situation very uncertain. One account, an unsourced web compilation, says the evacuees reached a safe haven without incident. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
   "evacuation": "31 people were evacuated (reported; sources conflict, with another account giving 39), on 2 November 2002. Those carried on US military transport are coded as more than 31 (a strict lower bound). The nationality split was not found.",
   "resolution": "Embassy operations were suspended."
  },
@@ -905,7 +905,7 @@
  "nhhc_2003_lbr": {
   "cause": "Renewed fighting for Monrovia in July 2003, with mortar fire and street fighting around the US Embassy.",
   "military": "Completed (Sheltering Sky, later Joint Task Force Liberia). Three Air Force HH-60 helicopters, staged in Sierra Leone from 13 July, inserted 41 Marines of a security team into the embassy on 21 July 2003. The USS Iwo Jima amphibious group (three ships) with the 26th Marine Expeditionary Unit followed.",
-  "force": "Hostile on the facts described: US forces were fired upon (a documented incident). No source read reports US military deaths or shots fired by US forces; both are coded as none by default, an assumption that is not confirmed. US military injuries are not coded: 17 to 44 Marines were evacuated with malaria, and whether disease counts is open with the author.",
+  "force": "Hostile on the facts described: US forces were fired upon (a documented incident). No source read reports US military deaths, injuries or shots fired by US forces; these are coded as none by default, an assumption that is not confirmed. Between 17 and 44 Marines were evacuated with malaria; by the author's ruling disease is noted but not counted.",
   "evacuation": "At least 41 people were flown out by the helicopters (a lower bound): 23 on 21 July 2003 and 18 a few days later.",
   "resolution": "The ships left the coast between 28 September and about 1 October 2003; 55 Marines stayed on at the embassy."
  },
@@ -941,14 +941,14 @@
   "cause": "Rebel forces attacked N'Djamena at the start of February 2008.",
   "military": "Completed (Aster Silver). Two US C-130s flew from N'Djamena airport on 4 February, where embassy staff worked inside a French security perimeter.",
   "force": "No source read reports US military deaths, injuries or shots fired by US forces; these are coded as none by default, an assumption that is not confirmed. Whether US forces were fired upon is not coded: the embassy chancery was hit by a rocket-propelled grenade and indirect fire, and whether that counts is open with the author.",
-  "evacuation": "More than 60 people on the 4 February 2008 lift (a strict lower bound): more than 24 Americans and more than 36 other nationals, to Cameroon. Seven more US citizens left on 6 February.",
+  "evacuation": "More than 60 people on the 4 February 2008 lift (a strict lower bound): more than 24 Americans and more than 36 other nationals, to Cameroon. Seven more US citizens left on 6 February. The table dates the start to 2 February 2008, from an embassy officer's account that families were woken at 2 a.m. that Saturday to be ready to leave within two hours; the account does not say whose aircraft carried them.",
   "resolution": "The last documented departures were on 6 February 2008."
  },
  "crs_2011_egy": {
   "cause": "The Egyptian uprising of January and February 2011.",
   "military": "Security support, with an evacuation flight recorded. A security force of about 40 from Central Command was sent on 31 January 2011 to strengthen security at the embassy in Cairo. A military flight took evacuees to Larnaca; most Americans left on State Department charters.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No count for the military flight is recorded and there is no total.",
+  "evacuation": "The table dates the start to 30 January 2011: a press report says about 70 people left that Sunday on a US military plane that was bringing in embassy staff. State Department charter flights began on 31 January. The table records no count for the military flight and there is no total.",
   "resolution": "The deployment is listed to 4 July 2011; its termination is not established."
  },
  "res_2011_lby_standby": {
@@ -982,7 +982,7 @@
  "res_2012_lby": {
   "cause": "The attack on US facilities in Benghazi on 11 September 2012.",
   "military": "Security support, with an evacuation flight recorded. A Marine security platoon from Rota, Spain, arrived in Tripoli on the evening of 12 September 2012. An Air Force C-17 left Tripoli at about 7:15 p.m. that day for Ramstein, Germany.",
-  "force": "No source read reports US military injuries or shots fired by US forces; both are coded as none by default, an assumption that is not confirmed. Whether US forces were fired upon, and US military deaths, are not coded: two Defense Department personnel of Team Tripoli were at the attack on the Benghazi annex, and a press report that Marine guards were among the Benghazi dead could not be confirmed; the attack came before this deployment, and whether it counts is open with the author.",
+  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them after the Marine security platoon arrived; all four are coded as none by default, an assumption that is not confirmed. The Benghazi attack of 11-12 September 2012, which caused the operation, is noted but not counted, by the author's ruling: two Defense Department personnel of Team Tripoli came under mortar fire at the annex, and a press report that Marine guards were among the dead could not be confirmed.",
   "evacuation": "The C-17 carried evacuees to Germany on 12 September 2012. No count is assigned and there is no total.",
   "resolution": "The end of the security deployment is not established."
  },
@@ -997,7 +997,7 @@
   "cause": "A rebel advance on Bangui in December 2012.",
   "military": "Completed. Two C-146 aircraft carried the evacuees, and about 50 personnel deployed to Chad from 27 to 29 December 2012 as a standby response force.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "About 40 people were flown from Bangui on 27 December 2012 (approximate, a press report); official reports say only embassy personnel and several private US citizens. They went to Cameroon.",
+  "evacuation": "About 40 people were flown from Bangui at about 1 a.m. local time on 28 December 2012, which was still 27 December in Washington (approximate, a press report); official reports say only embassy personnel and several private US citizens. They went to Cameroon.",
   "resolution": "The support force's deployment ended on 29 December 2012 and the embassy stayed closed until 2014."
  },
  "res_2013_lby": {
@@ -1045,7 +1045,7 @@
  "res_2014_lby": {
   "cause": "Militia fighting in Tripoli near the US Embassy in July 2014.",
   "military": "Completed, as a military-assisted departure. The Marine crisis-response force had been postured at Sigonella since May 2014. On 26 July Marines escorted the embassy convoy overland, with Air Force F-16s and other aircraft overhead.",
-  "force": "Uncertain environment; the movement was completed without incident, and US forces were not fired upon and fired no shots. No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed.",
+  "force": "Uncertain environment. A Defense Department release says the movement was conducted without incident, read under the author's ruling as US military deaths 0 and US military injuries 0, and as meaning that US forces fired no shots. US forces were fired upon, on a single account: the Marine Corps Times reports that indirect fire from militia clashes landed inside the embassy compounds and that the Marines were caught in the crossfire before the convoy left. By the author's ruling, a report of fire outweighs the general statement.",
   "evacuation": "The embassy staff drove to Tunisia on 26 July 2014 in about five hours. No sourced total is entered because the reported figures include the Marine security force. Estimate, not a sourced figure: 70 to 158.",
   "resolution": "The operation ended on 26 July 2014 with the embassy's operations suspended."
  },
@@ -1066,7 +1066,7 @@
  "res_2015_yem": {
   "cause": "Houthi forces took control of Sanaa in January 2015.",
   "military": "Completed. About 100 Marines protected the embassy. USS Iwo Jima and USS Fort McHenry were on station in the Red Sea by 21 January 2015 and were not used. On 11 February the staff and the Marines moved to the airport, where the Marines destroyed their weapons under an approved plan.",
-  "force": "Uncertain environment; the convoy to the airport was described as orderly and uneventful. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
+  "force": "Uncertain environment; a Pentagon spokesman described the convoy to the airport as orderly, uneventful and organized. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
   "evacuation": "The remaining staff left on 11 February 2015 on an Omani private jet to Muscat. No count is recorded and there is no total; no US military aircraft is recorded.",
   "resolution": "Embassy operations were suspended on 11 February 2015."
  },
@@ -1074,14 +1074,14 @@
   "cause": "Election violence in Burundi from April 2015 and a coup attempt on 13 May.",
   "military": "Security support. A Marine Security Guard augmentation unit reinforced the embassy in Bujumbura in spring 2015; the only dated evidence shows Marines arriving on 2 June.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "The State Department chartered three commercial flights on 17 May 2015 that carried about 20 US citizens and several other foreigners. No US military aircraft was used and the row has no total.",
+  "evacuation": "The State Department chartered three commercial flights on 17 May 2015 that carried about 20 US citizens and several other foreigners to Kigali, Rwanda. No US military aircraft was used and the row has no total.",
   "resolution": "The unit was still at the embassy in August 2015."
  },
  "res_2016_tur": {
   "cause": "Security concerns in southern Turkey led to an ordered departure of military dependants on 29 March 2016. The Defense Department called it an abundance of caution and not a response to a specific threat.",
   "military": "Completed. Air Mobility Command C-17s and contracted commercial aircraft flew the families out through Ramstein.",
   "force": "Permissive. No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "About 650 passengers left between 30 March and 1 April 2016 (approximate), for the United States. Flagged as a military-dependent departure.",
+  "evacuation": "About 670 dependants were expected to leave between 30 March and 1 April 2016 for the United States (approximate: a forecast given to the press when the order was announced; an earlier count gave about 650). Flagged as a military-dependent departure.",
   "resolution": "The movement was complete within about 74 hours of the order."
  },
  "crs_2016_ssd": {

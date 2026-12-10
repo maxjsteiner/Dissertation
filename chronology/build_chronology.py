@@ -19,7 +19,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BUILD = "neo-recheck-2026-12-09-all"
+BUILD = "neo-recheck-2026-12-10-conflicts"
 EVENTS = os.path.join(HERE, "..", BUILD, "events.csv")
 OUT = os.path.join(HERE, "NEO_evacuations_chronology.docx")
 DOC_DATE = "9 December 2026"
@@ -90,6 +90,34 @@ def table_line(r):
                                             ("Peak US aircraft", "aircraft")) if r[c].strip()]
     if pk: bits.append("Peak US forces: " + ", ".join(pk) + ".")
     return " ".join(bits) or None
+
+
+def _load(name):
+    p = os.path.join(HERE, name)
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+CONCERNS = _load("concerns.json")
+ROUTES = _load("routes.json")
+MODE_WORD = {"air": "by air", "heli": "by helicopter", "sea": "by sea", "land": "overland"}
+
+
+def routes_line(eid):
+    """Serials as text: '1. By air, Lahore to Tehran (label). ...'; inferred points are marked."""
+    ev = ROUTES.get(eid)
+    if not ev or not ev["serials"] or ev.get("held"):
+        return None
+    def pt(p):
+        if not p or not p.get("place"):
+            return "a destination the sources do not name"
+        return p["place"] + ("" if p.get("basis") == "sourced" else " (inferred)")
+    out = []
+    many = len(ev["serials"]) > 1
+    for s in ev["serials"]:
+        t = f"{MODE_WORD[s['mode']].capitalize()}, {pt(s['poe'])} to {pt(s.get('pod'))}"
+        if s.get("what"): t += f": {s['what'].rstrip('.')}"
+        out.append((f"{s['n']}. " if many else "") + t + ".")
+    return " ".join(out)
 
 
 def fmt_date(iso):
@@ -257,6 +285,8 @@ def build(events, N, RX):
         "The line under each heading gives the execution class in plain words: a completed evacuation or lift, a standby with no US lift, security support to a post, support to another party's evacuation, or an attempt that was aborted.",
         "Four flags mark special types of event, and the entry says so: military-dependent departures from US bases or US-run zones, rescues of detained Americans, head-of-state extractions, and refugee or mass lifts.",
         "Where the table records them, the staging country, safe haven and peak US troops, ships and aircraft are given in a closing \"From the table\" line, quoted as the table has them.",
+        "\"Officials’ concerns\" and \"Complications\" list what US government, diplomatic or military officials worried about regarding the evacuation, and what went wrong or made it harder. Each item is drawn from a source in the evidence. An entry with no such list has none in the sources read, which does not mean there were none.",
+        "\"Routes\" lists each serial where US-arranged transport moved evacuees: the mode, the place evacuees boarded and the first place they were landed. A place marked \"(inferred)\" is not named in a source. Onward travel is not listed.",
         "Review events are not part of the accepted set; they follow the main chronology with the reason each is under review. Excluded rows are listed last with the reason for exclusion.",
     ]
     for n in notes:
@@ -277,6 +307,16 @@ def build(events, N, RX):
         mr.font.color.rgb = RGBColor(0x55, 0x55, 0x55); mp.paragraph_format.keep_with_next = True
         for key, label in PARTS:
             p = doc.add_paragraph(); p.add_run(label + ". ").bold = True; p.add_run(e[key])
+        for key, label in (("concerns", "Officials’ concerns"), ("complications", "Complications")):
+            its = CONCERNS.get(r["ID"], {}).get(key, [])
+            if its:
+                p = doc.add_paragraph(); p.add_run(label + ".").bold = True; p.paragraph_format.keep_with_next = True
+                for it in its:
+                    q = doc.add_paragraph(style="List Bullet")
+                    q.add_run(it["text"] + (f" ({it['who']})" if it.get("who") else ""))
+        rl = routes_line(r["ID"])
+        if rl:
+            p = doc.add_paragraph(); p.add_run("Routes. ").bold = True; p.add_run(rl)
         tl = table_line(r)
         if tl:
             p = doc.add_paragraph(); p.add_run("From the table. ").bold = True; p.add_run(tl)

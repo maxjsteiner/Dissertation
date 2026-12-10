@@ -118,6 +118,11 @@ article.ev h3 em{font-style:normal;font-weight:500;color:var(--muted);font-size:
 .chips li.id{border:0;padding-left:0;font-family:var(--mono)}
 .part{margin:0 0 9px;max-width:68ch;font-size:.96rem}
 .part b{font-weight:600}
+.items{margin:0 0 9px;max-width:68ch;font-size:.96rem}
+.items b{font-weight:600}
+.items ul{margin:3px 0 0;padding-left:20px}
+.items li{margin-bottom:3px;cursor:help}
+.items .who{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
 article.ev.small{grid-template-columns:200px minmax(0,1fr)}
 article.ev.small h3{font-size:1.08rem}
 ul.excl{padding-left:20px;max-width:72ch;color:var(--muted);font-size:.95rem}
@@ -152,7 +157,8 @@ footer{grid-column:1/-1;border-top:1px solid var(--rule);padding:18px 0 40px;col
         <li>US deaths, US injuries, fired upon and fired shots follow the author's default rule of 9 December 2026: where no source read reports a death, injury or fire for an Included event, the field is coded 0 or No by default. These values are assumed, not confirmed; the account under "Casualties and force used" says which values are defaults and which come from a source. A dash in these four fields means the evidence mentions casualties or fire but whether they belong to the event is a scope question still open with the author; the entry text says what the evidence mentions.</li>
         <li>The total counts everyone moved through the coordinated operation, of any nationality, by military or government-arranged civilian transport. The force itself is not counted.</li>
         <li>Each total carries the table's qualifier, such as lower bound, subtotal, derived, or sources conflict. Estimates are labelled as estimates and are never the sourced total.</li>
-        <li>Maps use present-day borders and mark the crisis country. They are locators, not route maps.</li>
+        <li>Maps use present-day borders and mark the crisis country. Where US-arranged transport moved evacuees, the map draws each route from the place evacuees boarded (filled square) to the first place they were landed (open circle); onward travel is not drawn. A numbered badge marks each serial when there is more than one. A line is solid when a source names both ends and dashed when either end is inferred. A far destination is shown as an arrow at the map edge. Ship positions are approximate. Maps of short local routes zoom in. The list under the map names each point: APOE and APOD are the air ports of embarkation and debarkation, SPOE and SPOD the sea ports, HLZ a helicopter landing zone.</li>
+        <li>Officials’ concerns and Complications list what US government, diplomatic or military officials worried about regarding the evacuation, and what went wrong or made it harder. Each item is drawn from a source in the evidence; hover over an item to see which source it comes from. An event with no list has none in the sources read, which does not mean there were none.</li>
       </ul>
     </details>
   </header>
@@ -388,8 +394,17 @@ function card(e){
   s+='<div class="side">'+mapSvg(e)+routeKey(e)+scaleBlock(e)+figs(e)+'</div><div class="body">';
   s+='<p class="when">'+esc(e.date)+'</p><h3>'+esc(e.country)+(e.op?' <em>'+esc(e.op)+'</em>':'')+'</h3>'+chips(e);
   PARTS.forEach(function(p){s+='<p class="part"><b>'+p[1]+'.</b> '+esc(e.parts[p[0]])+'</p>';});
+  s+=itemList("Officials\u2019 concerns",e.concerns)+itemList("Complications",e.complications);
   if(e.staging||e.haven){s+='<p class="part"><b>Routing.</b> '+(e.staging?'Staging: '+esc(e.staging.replace(/\.$/,""))+'. ':'')+(e.haven?'Safe haven: '+esc(e.haven.replace(/\.$/,""))+'.':'')+'</p>';}
   return s+'</div></article>';
+}
+function itemList(label,arr){
+  if(!arr||!arr.length)return "";
+  var s='<div class="items"><b>'+label+'.</b><ul>';
+  arr.forEach(function(i){
+    s+='<li title="'+esc("Source: "+(i.src||"not titled"))+'">'+esc(i.t)+(i.who?' <span class="who">'+esc(i.who)+'</span>':'')+'</li>';
+  });
+  return s+'</ul></div>';
 }
 function smallCard(e){
   var s='<article class="ev small" id="'+e.id+'"><div class="side">'+mapSvg(e)+'</div><div class="body">';
