@@ -13,7 +13,7 @@ about, what complications arose, and the routes evacuees were moved on.
 | `chronology/NEO_evacuations_chronology.docx` | The summary as a Word document |
 | `chronology/web/index.html` | The same summary as a scrollable page, with a map per event that draws the evacuation routes where US-arranged transport moved people (reads `events.json` and `geo.json` beside it; serve the folder over HTTP to open it) |
 | `chronology/narratives.json`, `review_excluded.json` | The entry text, keyed by event ID |
-| `chronology/build_chronology.py`, `build_web.py`, `check_routes.py`, `ne10.py` | Scripts that build the Word file and the page data from the event table, and check the routes against the evidence |
+| `chronology/build_chronology.py`, `build_web.py`, `check_routes.py`, `ne10.py, sea_route.py (routes sea legs through water)` | Scripts that build the Word file and the page data from the event table, and check the routes against the evidence |
 | `chronology/check_report.txt` | Result of the consistency checks between the text and the table |
 
 How to read the entries:

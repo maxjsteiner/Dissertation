@@ -3,6 +3,7 @@
 Inputs (read-only): the event table named in build_chronology.py, narratives.json,
 review_excluded.json, and the country outlines given as the first argument
 (world_country_polygons.csv from the R project).
+Sea legs are routed through water by sea_route.py, using the 1:10m outlines in geo_src.
 The page itself is web/index.html, which fetches the two files written here.
 
 Run:  python -I -X utf8 build_web.py <path to world_country_polygons.csv>
@@ -137,9 +138,19 @@ def route_links(eid, R, G):
         L["what"] = "; ".join(L["what"])
         out.append(L)
     out.sort(key=lambda L: L["n"][0])
+    for L in out:       # sea legs follow the water from port to port
+        if L["mode"] == "sea" and L["b"] and SEA_RINGS:
+            k = (L["a"]["lon"], L["a"]["lat"], L["b"]["lon"], L["b"]["lat"])
+            if k not in _SEA:
+                _SEA[k] = sea_route.path(SEA_RINGS, k[:2], k[2:])
+            if _SEA[k]:
+                L["path"] = _SEA[k]
     return out, (ev.get("note") or None)
 
 
+import ne10, sea_route
+SEA_RINGS = [r for v in ne10.rings().values() for r in v]   # 1:10m outlines, the land mask for sea legs
+_SEA = {}
 ROUTES, GAZ = load_routes()
 CONCERNS = json.load(open(os.path.join(HERE, "concerns.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "concerns.json")) else {}
 EVQ = {}            # evidence id -> source id, for the hover text
