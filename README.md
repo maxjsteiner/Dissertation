@@ -17,8 +17,12 @@ used, the evacuation itself, and the resolution.
 
 How to read the entries:
 
-- A statement that something is "not recorded in the sources read" (a dash on
-  the page) means the field is blank in the table. A blank is never a zero.
+- US military deaths, injuries, "fired upon" and "fired shots": where no source
+  read reports any, the table codes none by default. This is an assumption, not
+  a confirmed zero; the entries say so, and the web page marks those values with
+  an asterisk. A few cells stay uncoded where a scope question is open.
+- For other fields, a dash on the page or "not recorded in the sources read"
+  means the field is blank in the table. A blank is never a zero.
 - Totals carry the table's qualifier (lower bound, subtotal, derived, sources
   conflict). Estimates are labelled as estimates and are never the sourced total.
 - Maps use present-day borders and locate the crisis country only.

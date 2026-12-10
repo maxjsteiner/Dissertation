@@ -111,6 +111,8 @@ def event_record(r, N, RX):
         "troops": val(r, "Peak US troops"), "ships": val(r, "Peak US ships"), "aircraft": val(r, "Peak US aircraft"),
         "deaths": val(r, "US military deaths"), "injuries": val(r, "US military injuries"),
         "firedUpon": val(r, "US fired upon"), "firedShots": val(r, "US fired shots"),
+        "deathsQ": val(r, "Deaths qualifier"), "injuriesQ": val(r, "Injuries qualifier"),
+        "firedUponQ": val(r, "Fired upon qualifier"), "firedShotsQ": val(r, "Fired shots qualifier"),
     }
     if r["ID"] in MARKERS:
         rec["marker"] = list(MARKERS[r["ID"]])

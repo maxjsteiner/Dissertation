@@ -90,6 +90,8 @@ dl.figs div{min-width:0}
 dl.figs dt{font-family:var(--mono);font-size:.66rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 dl.figs dd{margin:0;font-family:var(--mono);font-size:.92rem}
 dl.figs dd.na{color:var(--muted)}
+dl.figs dd.dflt{color:var(--muted);cursor:help}
+dl.figs dd.dflt sup{font-size:.7em}
 .when{font-family:var(--mono);font-size:.8rem;color:var(--accent);margin:0 0 2px}
 article.ev h3{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.2;margin:0 0 8px;text-wrap:balance}
 article.ev h3 em{font-style:normal;font-weight:500;color:var(--muted);font-size:1rem}
@@ -130,7 +132,8 @@ footer{grid-column:1/-1;border-top:1px solid var(--rule);padding:18px 0 40px;col
       <summary>How to read the entries</summary>
       <ul>
         <li>Entries run in order of the date the US military operation began. Where the table has no start date, a date from the row's notes is used and the heading says so.</li>
-        <li>A dash (–) means the field is blank in the table: no source read gives the figure. A blank is never a zero.</li>
+        <li>A dash (–) means the field is not coded: it is blank in the table. For counts, dates and force sizes this means no source read gives the figure, and a blank is never a zero.</li>
+        <li>US deaths, US injuries, fired upon and fired shots follow the author's default rule of 9 December 2026: where no source read reports a death, injury or fire for an Included event, the field is coded 0 or No by default. These values are assumed, not confirmed, and are marked with an asterisk (*); hover for the note. Values without an asterisk come from a source, sourced zeros and "No" included. A dash in these four fields means the evidence mentions casualties or fire but whether they belong to the event is a scope question still open with the author; the entry text says what the evidence mentions.</li>
         <li>The total counts everyone moved through the coordinated operation, of any nationality, by military or government-arranged civilian transport. The force itself is not counted.</li>
         <li>Each total carries the table's qualifier, such as lower bound, subtotal, derived, or sources conflict. Estimates are labelled as estimates and are never the sourced total.</li>
         <li>The scale bar under each map is the same for every event: a logarithmic scale from 1 to 1,000,000 people. The dark bar is the sourced total, the open circle is the number carried on US military transport, and a thin coloured line is an estimate range.</li>
@@ -268,10 +271,17 @@ function scaleBlock(e){
 }
 function figs(e){
   var rows=[["Americans",e.us],["US military lift",e.mil],["Peak troops",e.troops],["Peak ships",e.ships],["Peak aircraft",e.aircraft],
-            ["US deaths",e.deaths],["US injuries",e.injuries],["Fired upon",e.firedUpon],["Fired shots",e.firedShots]];
+            ["US deaths",e.deaths,e.deathsQ,1],["US injuries",e.injuries,e.injuriesQ,1],["Fired upon",e.firedUpon,e.firedUponQ,1],["Fired shots",e.firedShots,e.firedShotsQ,1]];
   return '<dl class="figs">'+rows.map(function(r){
     var v=fmt(r[1]);
-    return '<div><dt>'+r[0]+'</dt><dd'+(v===null?' class="na" title="Not recorded in the sources read"':'')+'>'+(v===null?'–':esc(v))+'</dd></div>';
+    if(v===null){
+      var t=r[3]?"Not coded: the evidence mentions casualties or fire, and its scope is open with the author":"Not recorded in the sources read";
+      return '<div><dt>'+r[0]+'</dt><dd class="na" title="'+t+'">–</dd></div>';
+    }
+    if(r[3] && r[2] && /^Assumed/.test(r[2])){
+      return '<div><dt>'+r[0]+'</dt><dd class="dflt" title="Assumed: no report found; not confirmed">'+esc(v)+'<sup>*</sup></dd></div>';
+    }
+    return '<div><dt>'+r[0]+'</dt><dd>'+esc(v)+'</dd></div>';
   }).join("")+'</dl>';
 }
 function chips(e){

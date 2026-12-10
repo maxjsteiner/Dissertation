@@ -1,7 +1,7 @@
 """Build NEO_evacuations_chronology.docx from the event table and the narrative files.
 
 Inputs (read-only):
-  ../neo-recheck-2026-12-09/events.csv   the event table
+  ../neo-recheck-2026-12-09-all/events.csv   the event table
   narratives.json        one entry per Included event: cause, military, force, evacuation, resolution
   review_excluded.json   short texts for Review and Excluded rows
 Output:
@@ -19,26 +19,25 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BUILD = "neo-recheck-2026-12-09"
+BUILD = "neo-recheck-2026-12-09-all"
 EVENTS = os.path.join(HERE, "..", BUILD, "events.csv")
 OUT = os.path.join(HERE, "NEO_evacuations_chronology.docx")
 DOC_DATE = "9 December 2026"
 
-# Events with no start date in the table columns: (sort key, heading text).
-# The dates come from the row's own notes; "approx." marks list or note dates.
+# Events with no start date in the table columns, or whose table date needs a qualifier
+# in the heading: (sort key, heading text). The dates come from the row's own notes.
 DATE_OVERRIDES = {
     "res_1948_pse_jerusalem": ("1948-07-18", "July 1948 (date disputed)"),
     "res_1950_prk_december_sealift": ("1950-12-04", "December 1950"),
-    "crs_1959_cub": ("1959-01-01", "January 1959"),
     "res_1964_cyp_aug": ("1964-08-09", "August 1964"),
     "cna_1975_eth": ("1975-01-01", "January 1975"),
     "cna_1975_lbn": ("1975-08-01", "August 1975 to July 1976"),
-    "crs_1980_irn": ("1980-04-24", "24-25 April 1980"),
+    "crs_1983_grd": ("1983-10-20", "20-30 October 1983"),
     "cna_1985_lbn": ("1985-03-01", "March 1985 (list date)"),
     "cna_1986_yem": ("1986-01-13", "January 1986"),
     "sg_1988_mmr": ("1988-12-31", "1988"),
     "sg_1989_lbn": ("1989-02-15", "February to March 1989"),
-    "res_1989_phl": ("1989-12-01", "December 1989"),
+    "cna_1989_pan": ("1989-05-11", "11 May to 29 June 1989"),
     "res_1990_tcd": ("1990-12-07", "December 1990"),
     "cna_1991_sdn": ("1991-01-01", "1991"),
     "res_1991_isr": ("1991-01-18", "January 1991"),
@@ -46,8 +45,8 @@ DATE_OVERRIDES = {
     "res_1994_hti": ("1994-07-01", "July to September 1994"),
     "cna_1994_som": ("1994-09-08", "September 1994"),
     "res_1996_sau_desert_focus": ("1996-08-01", "August 1996"),
+    "crs_1997_sle": ("1997-05-25", "25 May to 3 June 1997"),
     "cna_1998_idn": ("1998-05-15", "May 1998 (list date)"),
-    "cna_1998_cod": ("1998-08-10", "August 1998 (list date)"),
     "res_1998_kwt": ("1998-12-16", "December 1998"),
     "res_1999_mkd": ("1999-12-31", "1999"),
     "crs_2000_sle": ("2000-05-12", "May 2000"),
@@ -56,7 +55,7 @@ DATE_OVERRIDES = {
     "res_2013_egy": ("2013-07-02", "July 2013"),
     "res_2013_lby_oct": ("2013-10-06", "October 2013"),
     "res_2014_ukr": ("2014-02-25", "February 2014"),
-    "res_2014_caf": ("2014-09-01", "September 2014 to January 2015"),
+    "res_2014_caf": ("2014-09-10", "10 September 2014 to January 2015"),
     "res_2015_bdi": ("2015-04-30", "Spring 2015"),
     "res_2018_hti": ("2018-07-10", "July 2018"),
     "res_2019_hti": ("2019-02-15", "February 2019"),
@@ -114,6 +113,49 @@ def num(s):
     return f"{int(s):,}"
 
 
+# The four force-risk fields: (value column, qualifier column, word used for the field in a
+# "by default" sentence, word used in a "not coded" sentence, sourced-statement patterns by value).
+FORCE = [
+    ("US military deaths", "Deaths qualifier", r"deaths", r"deaths", None),
+    ("US military injuries", "Injuries qualifier", r"injuries", r"injuries", None),
+    ("US fired upon", "Fired upon qualifier", r"hostile fire against", r"fired upon",
+     {"Yes": r"(?<!not )fired upon", "No": r"not fired upon"}),
+    ("US fired shots", "Fired shots qualifier", r"shots fired by", r"fired shots",
+     {"Yes": r"fired shots", "No": r"fired no shots|did not fire"}),
+]
+DEFAULT_MARK = "by default"
+
+
+def force_checks(i, r, force):
+    """Errors for the force part: a default must be described as a default and never as sourced;
+    a sourced value must be stated and not called a default; a blank must be described as not coded."""
+    err = []
+    sents = re.split(r"(?<=\.)\s+", force)
+    dflt = " ".join(s for s in sents if DEFAULT_MARK in s)
+    rest = " ".join(s for s in sents if DEFAULT_MARK not in s)
+    nc = " ".join(s for s in sents if "not coded" in s)
+    for col, qcol, dword, ncword, pats in FORCE:
+        v, q = r[col].strip(), r.get(qcol, "").strip()
+        if q.startswith("Assumed"):
+            if not re.search(dword, dflt):
+                err.append(f"{i}: {col} is an assumed default but no 'by default' sentence names it")
+            any_sourced = rf"{dword} \d" if pats is None else "|".join(pats.values())
+            if re.search(any_sourced, rest):
+                err.append(f"{i}: {col} is an assumed default but the entry states it as sourced")
+        elif v:
+            if re.search(dword, dflt):
+                err.append(f"{i}: {col} is sourced ({q}) but the entry calls it a default")
+            want = rf"{dword} {re.escape(v)}\b" if pats is None else pats.get(v, r"$^")
+            if not re.search(want, rest):
+                err.append(f"{i}: {col} = {v} ({q}) not stated in the force part")
+        else:
+            if not re.search(ncword, nc):
+                err.append(f"{i}: {col} is blank but the entry does not say it is not coded")
+            if re.search(dword, dflt):
+                err.append(f"{i}: {col} is blank but the entry calls it a default")
+    return err
+
+
 def run_checks(events, N, RX):
     """Return (errors, warnings). Errors stop the build."""
     err, warn = [], []
@@ -141,13 +183,7 @@ def run_checks(events, N, RX):
                     "Third-country nationals evacuated"):
             v = r[col].strip()
             if v and num(v) not in whole: warn.append(f"{i}: {col} {num(v)} not mentioned")
-        for col, word in (("US military deaths", "deaths"), ("US military injuries", "injuries")):
-            v = r[col].strip()
-            if v and not re.search(rf"{word} {v}\b", e["force"]): err.append(f"{i}: {col} {v} not stated in the force part")
-        for col in ("US fired upon", "US fired shots"):
-            v = r[col].strip()
-            if v == "Yes" and not re.search(r"fired upon|fired shots|fired on|hit by|under (heavy )?fire", e["force"]):
-                warn.append(f"{i}: {col}=Yes not reflected")
+        err += force_checks(i, r, e["force"])
         if any(r[c].strip() for c in ("Est. total evacuated (low)", "Est. total evacuated (best)", "Est. total evacuated (high)")):
             if "stimate" not in ev: err.append(f"{i}: has an estimate but the text does not label one")
             for c in ("Est. total evacuated (low)", "Est. total evacuated (best)", "Est. total evacuated (high)"):
@@ -201,7 +237,8 @@ def build(events, N, RX):
     doc.add_heading("How to read this document", level=1)
     notes = [
         "Each Included event has one entry, in order of the date the US military operation began. Where the table has no operation start, the first evacuation date or a date from the row's notes is used, and the heading says so where the date is a list date or is disputed.",
-        "Every entry is written from the event table and its evidence. A statement that something is \"not recorded in the sources read\" means the field is blank in the table. A blank is never a zero: it means no source read gives the figure.",
+        "Every entry is written from the event table and its evidence. A statement that something is \"not recorded in the sources read\" means the field is blank in the table. A blank count is never a zero: it means no source read gives the figure.",
+        "Casualties and force used follow the author's default rule of 9 December 2026. For an Included event, US military deaths, US military injuries, hostile fire against US forces and shots fired by US forces that no source read reports are coded as none (0 or No) by default. The entry says so (\"coded as none by default, an assumption that is not confirmed\"): such a value is an assumption, not a finding. Values a source states, including sourced zeros and sourced \"No\", are given with their qualifier. A force field that is \"not coded\" is blank on purpose: the evidence mentions casualties or fire, but whether they belong to the event is a scope question still open with the author, and the entry says what the evidence mentions.",
         "Totals carry the table's qualifier in brackets. \"Exact\" and \"reported\" are stated figures. A \"lower bound\" means at least that many. A \"subtotal\" covers only part of the operation, such as one lift or one ship. \"Derived\" means the figure is a sum that no single source states. \"Sources conflict\" means at least one other official figure exists.",
         "Estimates are always labelled as estimates and are never the sourced total. They appear only where the table has an entry in its estimate columns.",
         "The total counts everyone moved through the coordinated operation, by military or government-arranged civilian transport, of any nationality. The force itself, including Marine guards, is not counted. Where a source separates the number carried on US military transport, the entry gives it.",
