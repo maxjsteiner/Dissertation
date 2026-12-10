@@ -294,6 +294,7 @@ function card(e){
   s+='<div class="side">'+mapSvg(e)+scaleBlock(e)+figs(e)+'</div><div class="body">';
   s+='<p class="when">'+esc(e.date)+'</p><h3>'+esc(e.country)+(e.op?' <em>'+esc(e.op)+'</em>':'')+'</h3>'+chips(e);
   PARTS.forEach(function(p){s+='<p class="part"><b>'+p[1]+'.</b> '+esc(e.parts[p[0]])+'</p>';});
+  if(e.staging||e.haven){s+='<p class="part"><b>Routing.</b> '+(e.staging?'Staging: '+esc(e.staging.replace(/\.$/,""))+'. ':'')+(e.haven?'Safe haven: '+esc(e.haven.replace(/\.$/,""))+'.':'')+'</p>';}
   return s+'</div></article>';
 }
 function smallCard(e){

@@ -80,6 +80,18 @@ PARTS = [("cause", "Cause"), ("military", "Military involvement"), ("force", "Ca
          ("evacuation", "The evacuation"), ("resolution", "Resolution")]
 
 
+def table_line(r):
+    """Staging country, safe haven and peak US forces, quoted from the table; None if all blank."""
+    bits = []
+    for col, lab in (("Staging country", "Staging"), ("Safe haven", "Safe haven")):
+        v = r[col].strip()
+        if v: bits.append(f"{lab}: {v.rstrip('.')}.")
+    pk = [f"{int(r[c]):,} {w}" for c, w in (("Peak US troops", "troops"), ("Peak US ships", "ships"),
+                                            ("Peak US aircraft", "aircraft")) if r[c].strip()]
+    if pk: bits.append("Peak US forces: " + ", ".join(pk) + ".")
+    return " ".join(bits) or None
+
+
 def fmt_date(iso):
     d = datetime.date.fromisoformat(iso)
     return f"{d.day} {d.strftime('%B %Y')}"
@@ -244,6 +256,7 @@ def build(events, N, RX):
         "The total counts everyone moved through the coordinated operation, by military or government-arranged civilian transport, of any nationality. The force itself, including Marine guards, is not counted. Where a source separates the number carried on US military transport, the entry gives it.",
         "The line under each heading gives the execution class in plain words: a completed evacuation or lift, a standby with no US lift, security support to a post, support to another party's evacuation, or an attempt that was aborted.",
         "Four flags mark special types of event, and the entry says so: military-dependent departures from US bases or US-run zones, rescues of detained Americans, head-of-state extractions, and refugee or mass lifts.",
+        "Where the table records them, the staging country, safe haven and peak US troops, ships and aircraft are given in a closing \"From the table\" line, quoted as the table has them.",
         "Review events are not part of the accepted set; they follow the main chronology with the reason each is under review. Excluded rows are listed last with the reason for exclusion.",
     ]
     for n in notes:
@@ -264,6 +277,9 @@ def build(events, N, RX):
         mr.font.color.rgb = RGBColor(0x55, 0x55, 0x55); mp.paragraph_format.keep_with_next = True
         for key, label in PARTS:
             p = doc.add_paragraph(); p.add_run(label + ". ").bold = True; p.add_run(e[key])
+        tl = table_line(r)
+        if tl:
+            p = doc.add_paragraph(); p.add_run("From the table. ").bold = True; p.add_run(tl)
 
     doc.add_heading("Events under review", level=1)
     doc.add_paragraph("These rows are kept for audit and are not in the accepted set. Each is still open for lack of evidence or because the decisions taken so far do not settle it.")

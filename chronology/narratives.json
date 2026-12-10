@@ -31,7 +31,7 @@
   "cause": "North Korea invaded South Korea on 25 June 1950. With tanks massed about 17 miles north of Seoul, Ambassador Muccio decided around midnight on 25-26 June to send dependants out through Inchon.",
   "military": "Completed evacuation. Far East Air Forces flew evacuees from Kimpo and Suwon to Japan in transports, and the destroyers USS Mansfield and USS De Haven escorted the sea lift.",
   "force": "US forces were fired upon and fired shots during the operation (documented incidents). No source read reports US military deaths or injuries; both are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "The total is 1,533, a derived subtotal: 851 US citizens by air (a lower bound) and 682 people of mixed nationality who sailed from Inchon on 26 June in the Norwegian merchant ship Reinholte. On the sea leg the US role was escort, not carriage. Other parts of the evacuation are not established. The lifts ran from 26 to 28 June.",
+  "evacuation": "The total is 1,533, a derived subtotal: 851 US citizens by air (a lower bound) and 682 people of mixed nationality who sailed from Inchon on 26 June in the Norwegian merchant ship Reinholt. On the sea leg the US role was escort, not carriage. Other parts of the evacuation are not established. The lifts ran from 26 to 28 June.",
   "resolution": "The last air evacuees left on 28 June 1950 as Seoul fell. Evacuees went to Japan."
  },
  "res_1950_prk_december_sealift": {
@@ -71,7 +71,7 @@
  },
  "crs_1955_twn": {
   "cause": "In January 1955 forces of the People's Republic of China bombarded the Tachen Islands and took Ichiang. The Nationalist government decided in early February to give up the islands, and Washington agreed to protect the evacuation.",
-  "military": "Completed. US Navy ships carried the evacuees, covered by the six carriers of Task Force 77. A 209-man shore party of the 3d Marine Division helped on the islands.",
+  "military": "Completed. US Navy ships carried the evacuees, covered by the carriers of Task Force 77: the table lists five (Kearsarge, Essex, Wasp, Midway and Yorktown), while Siegel counts six. A 209-man shore party of the 3d Marine Division helped on the islands.",
   "force": "US forces were fired upon (a documented incident). No source read reports US military deaths, injuries or shots fired by US forces; these are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "More than 26,000 people (a strict lower bound): more than 15,000 civilians and 11,000 Nationalist military personnel, moved to Taiwan from about 8 February 1955. Most were Chinese nationals; Americans were a small share. Flagged as a refugee or mass lift.",
   "resolution": "The islands were given up and the evacuees were landed on Taiwan. The evacuation ended on 12 February 1955."
