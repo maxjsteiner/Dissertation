@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>US Evacuation Operations 1946–2023</title>
-<meta name="claude:search" content="A scrollable chronology of US military noncombatant evacuation operations from 1946 to 2023. Each event has a locator map, a scale graphic for the number evacuated, force and casualty figures, and a short account of the cause, military involvement, the evacuation and its resolution. Filter by type of operation or search by country. Looks like an annotated nautical chart index.">
+<meta name="claude:search" content="A scrollable chronology of US military noncombatant evacuation operations from 1946 to 2023. Each event has a locator map, force and casualty figures, and a short account of the cause, military involvement, the evacuation and its resolution. Filter by type of operation or search by country. Looks like an annotated nautical chart index.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -14,17 +14,18 @@
   --sea:#dde6ec; --land:#e8e2cf; --land-edge:#b5ae97; --accent:#a61e5c; --accent-soft:#f3dbe6;
   --display:"IBM Plex Serif",Georgia,serif; --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --r-air:#17212b; --r-heli:#6b3fa0; --r-sea:#1b5e8c; --r-land:#8a5a12;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --paper:#0f151b; --card:#17202a; --ink:#e5eaee; --muted:#94a2af; --rule:#2b3743;
-    --sea:#0e1922; --land:#2c3742; --land-edge:#4a5866; --accent:#ff7ab3; --accent-soft:#3b1f2d;
+    --sea:#0e1922; --land:#2c3742; --land-edge:#4a5866; --accent:#ff7ab3; --accent-soft:#3b1f2d; --r-air:#e5eaee; --r-heli:#b48ef0; --r-sea:#6fb3e0; --r-land:#d6a65a;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --paper:#0f151b; --card:#17202a; --ink:#e5eaee; --muted:#94a2af; --rule:#2b3743;
-  --sea:#0e1922; --land:#2c3742; --land-edge:#4a5866; --accent:#ff7ab3; --accent-soft:#3b1f2d;
+  --sea:#0e1922; --land:#2c3742; --land-edge:#4a5866; --accent:#ff7ab3; --accent-soft:#3b1f2d; --r-air:#e5eaee; --r-heli:#b48ef0; --r-sea:#6fb3e0; --r-land:#d6a65a;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -75,16 +76,32 @@ svg.map .ring{fill:none;stroke:var(--accent);stroke-width:1.4}
 svg.map .dot{fill:var(--accent);stroke:var(--card);stroke-width:1.2}
 svg.map text{font-family:var(--mono);font-size:10px;fill:var(--muted)}
 svg.map text.place{fill:var(--ink);font-size:11px;font-weight:500;paint-order:stroke;stroke:var(--sea);stroke-width:3px}
+svg.map .rt{stroke-width:2.2;fill:none;stroke-linecap:round}
+svg.map .rt.inf{stroke-dasharray:5 4}
+svg.map .m-air{stroke:var(--r-air)} svg.map path.ah.m-air{fill:var(--r-air)}
+svg.map .m-heli{stroke:var(--r-heli)} svg.map path.ah.m-heli{fill:var(--r-heli)}
+svg.map .m-sea{stroke:var(--r-sea)} svg.map path.ah.m-sea{fill:var(--r-sea)}
+svg.map .m-land{stroke:var(--r-land)} svg.map path.ah.m-land{fill:var(--r-land)}
+svg.map path.ah{stroke:none}
+svg.map .poe{fill:var(--ink);stroke:var(--card);stroke-width:1.2}
+svg.map .pod{fill:var(--card);stroke:var(--ink);stroke-width:1.6}
+svg.map .sn rect{fill:var(--ink)} svg.map .sn text{fill:var(--card);font-size:9px;font-weight:600}
+svg.map text.rtl{fill:var(--ink);font-size:10px;paint-order:stroke;stroke:var(--sea);stroke-width:3px}
+svg.map text.rtl.off{font-style:italic}
+.rkey{font-size:.78rem;color:var(--muted);margin-top:-4px}
+.rkey ol{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:3px}
+.rkey li{color:var(--ink);line-height:1.35}
+.rkey li b{display:inline-block;min-width:1.6em;padding:0 4px;margin-right:3px;border-radius:7px;background:var(--ink);color:var(--card);font-family:var(--mono);font-size:.72rem;text-align:center}
+.rkey b.m-air{background:var(--r-air)} .rkey b.m-heli{background:var(--r-heli)} .rkey b.m-sea{background:var(--r-sea)} .rkey b.m-land{background:var(--r-land)}
+.rkey .role{font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.rkey i{color:var(--muted)}
+.rkey .what{display:block;color:var(--muted);padding-left:2.1em}
+.rleg{margin:0;font-size:.7rem}
+.rleg .sw{display:inline-block;width:7px;height:7px;margin:0 3px 0 6px;vertical-align:middle}
+.rleg .sw.sq{background:var(--ink)} .rleg .sw.ci{border:1.5px solid var(--ink);border-radius:50%}
 .scale{font-family:var(--mono);font-size:.74rem;color:var(--muted)}
 .scale .big{font-family:var(--display);font-size:1.55rem;font-weight:600;color:var(--ink);line-height:1.1;font-variant-numeric:tabular-nums}
 .scale .q{display:block;margin:2px 0 6px}
-.scale svg{display:block;width:100%;height:auto;overflow:visible}
-.scale svg .track{stroke:var(--rule);stroke-width:6;stroke-linecap:round}
-.scale svg .fill{stroke:var(--ink);stroke-width:6;stroke-linecap:round}
-.scale svg .est{stroke:var(--accent);stroke-width:2}
-.scale svg .mil{fill:var(--card);stroke:var(--ink);stroke-width:1.5}
-.scale svg text{font-family:var(--mono);font-size:9px;fill:var(--muted)}
-.scale svg .tick{stroke:var(--muted);stroke-width:1}
 dl.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;margin:0;font-variant-numeric:tabular-nums}
 dl.figs div{min-width:0}
 dl.figs dt{font-family:var(--mono);font-size:.66rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
@@ -135,7 +152,6 @@ footer{grid-column:1/-1;border-top:1px solid var(--rule);padding:18px 0 40px;col
         <li>US deaths, US injuries, fired upon and fired shots follow the author's default rule of 9 December 2026: where no source read reports a death, injury or fire for an Included event, the field is coded 0 or No by default. These values are assumed, not confirmed; the account under "Casualties and force used" says which values are defaults and which come from a source. A dash in these four fields means the evidence mentions casualties or fire but whether they belong to the event is a scope question still open with the author; the entry text says what the evidence mentions.</li>
         <li>The total counts everyone moved through the coordinated operation, of any nationality, by military or government-arranged civilian transport. The force itself is not counted.</li>
         <li>Each total carries the table's qualifier, such as lower bound, subtotal, derived, or sources conflict. Estimates are labelled as estimates and are never the sourced total.</li>
-        <li>The scale bar under each map is the same for every event: a logarithmic scale from 1 to 1,000,000 people. The dark bar is the sourced total, the open circle is the number carried on US military transport, and a thin coloured line is an estimate range.</li>
         <li>Maps use present-day borders and mark the crisis country. They are locators, not route maps.</li>
       </ul>
     </details>
@@ -196,14 +212,31 @@ function mapSvg(e){
   var m=g.m, cx=(m[0]+m[2])/2, cy=(m[1]+m[3])/2;
   if(e.marker){cx=(cx+e.marker[0])/2;cy=(cy+e.marker[1])/2;}
   var k=Math.cos(cy*Math.PI/180); if(k<0.25)k=0.25;
-  var bw=m[2]-m[0], bh=m[3]-m[1];
+  var bw=m[2]-m[0], bh=m[3]-m[1], zoomed=false;
   var w=Math.max(bw*2.6, bh*2.6*(W/H)/k, 22/k); if(w>170)w=170;
   var h=w*k*H/W;
+  if(e.routes&&e.routes.length){ /* local routes: zoom in so the points separate */
+    var fx0=cx-w/2, fx1=cx+w/2, fy0=cy-h/2, fy1=cy+h/2, rx0=1e9, rx1=-1e9, ry0=1e9, ry1=-1e9, np=0;
+    e.routes.forEach(function(r){[r.a,r.b].forEach(function(p){
+      if(!p||p.lon<fx0||p.lon>fx1||p.lat<fy0||p.lat>fy1)return;
+      np++; if(p.lon<rx0)rx0=p.lon; if(p.lon>rx1)rx1=p.lon; if(p.lat<ry0)ry0=p.lat; if(p.lat>ry1)ry1=p.lat;
+    });});
+    if(np>1){
+      var minW=Math.max(0.5,Math.min(3,bw*1.5)), need=Math.max((rx1-rx0)*2.6,(ry1-ry0)*2.6*(W/H)/k,minW);
+      if((rx1-rx0)<w*0.25&&(ry1-ry0)<h*0.25&&need<w){w=need;h=w*k*H/W;cx=(rx0+rx1)/2;cy=(ry0+ry1)/2;zoomed=true;}
+    }
+  }
   if(cy+h/2>84)cy=84-h/2; if(cy-h/2<-84)cy=-84+h/2;
   var x0=cx-w/2, y1=cy+h/2, y0=cy-h/2, x1=cx+w/2;
   function X(lon){return ((lon-x0)/w*W).toFixed(1);}
   function Y(lat){return ((y1-lat)/h*H).toFixed(1);}
+  var HI=(zoomed&&e.hi&&x0>=e.hi.box[0]&&y0>=e.hi.box[1]&&x1<=e.hi.box[2]&&y1<=e.hi.box[3])?e.hi.r:null;
   function path(iso){
+    if(HI){
+      var rs=HI[iso]||[], dd="";
+      for(var q=0;q<rs.length;q++){var a2=rs[q];dd+="M"+X(a2[0])+" "+Y(a2[1]);for(var t=2;t<a2.length;t+=2)dd+="L"+X(a2[t])+" "+Y(a2[t+1]);dd+="Z";}
+      return dd;
+    }
     var c=GEO[iso], d="";
     for(var j=0;j<c.r.length;j++){
       var b=c.bb[j]; if(b[2]<x0||b[0]>x1||b[3]<y0||b[1]>y1)continue;
@@ -215,23 +248,27 @@ function mapSvg(e){
     return d;
   }
   var s='<svg class="map" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Locator map: '+esc(e.country)+'">';
-  var step=w>90?20:(w>40?10:5), gl="";
+  var step=w>90?20:(w>40?10:(w>12?5:(w>4?1:(w>1.2?0.5:0.1)))), gl="";
   for(var lo=Math.ceil(x0/step)*step;lo<x1;lo+=step)gl+="M"+X(lo)+" 0V"+H;
   for(var la=Math.ceil(y0/step)*step;la<y1;la+=step)gl+="M0 "+Y(la)+"H"+W;
   s+='<path class="grat" d="'+gl+'"/>';
   var others="";
-  Object.keys(GEO).forEach(function(iso){ if(iso!==e.iso){var d=path(iso); if(d)others+=d;} });
+  Object.keys(HI||GEO).forEach(function(iso){ if(iso!==e.iso){var d=path(iso); if(d)others+=d;} });
   s+='<path class="land" d="'+others+'"/>';
   s+='<path class="hit" d="'+path(e.iso)+'"/>';
   var frac=(bw*bh*k)/(w*h*k), px, py, label=e.country;
   if(e.marker){px=e.marker[0];py=e.marker[1];label=e.marker[2];}
   else{px=(m[0]+m[2])/2;py=(m[1]+m[3])/2;}
-  if(e.marker||frac<0.004){
+  if(!zoomed&&(e.marker||frac<0.004)){
     s+='<circle class="ring" cx="'+X(px)+'" cy="'+Y(py)+'" r="13"/><circle class="dot" cx="'+X(px)+'" cy="'+Y(py)+'" r="3.5"/>';
   }
+
   var lx=Number(X(px)), ly=Number(Y(py))+(e.marker||frac<0.004?28:4);
   if(ly>H-8)ly=Number(Y(py))-20;
   var anchor=lx<70?"start":(lx>W-70?"end":"middle");
+  if(zoomed){lx=8;ly=15;anchor="start";}
+  var lw=label.length*6.8, lbx=anchor==="start"?lx:(anchor==="end"?lx-lw:lx-lw/2);
+  if(e.routes&&e.routes.length)s+=routeSvg(e,X,Y,x0,w,[lbx,ly-10,lbx+lw,ly+3]);
   s+='<text class="place" x="'+lx+'" y="'+ly+'" text-anchor="'+anchor+'">'+esc(label)+'</text>';
   function deg(v,p,n){return Math.abs(Math.round(v))+"°"+(v>=0?p:n);}
   s+='<text x="6" y="'+(H-6)+'">'+deg(cy,"N","S")+" "+deg(cx,"E","W")+'</text>';
@@ -239,22 +276,81 @@ function mapSvg(e){
   return s+'</svg>';
 }
 
-/* ---------- scale bar: log 1 .. 1,000,000, same for every event ---------- */
-function sx(n){var v=Math.log(Math.max(1,n))/Math.LN10; return 8+v/6*264;}
-function scaleSvg(e){
-  var s='<svg viewBox="0 0 280 34" role="img" aria-label="Number evacuated on a logarithmic scale from 1 to 1,000,000">';
-  s+='<line class="track" x1="8" y1="8" x2="272" y2="8"/>';
-  if(e.total!==null && Number(e.total)>0)s+='<line class="fill" x1="8" y1="8" x2="'+sx(Number(e.total)).toFixed(1)+'" y2="8"/>';
-  if(e.estLow!==null && e.estHigh!==null){
-    s+='<line class="est" x1="'+sx(Number(e.estLow)).toFixed(1)+'" y1="16.5" x2="'+sx(Number(e.estHigh)).toFixed(1)+'" y2="16.5"/>';
-    if(e.estBest!==null)s+='<line class="est" x1="'+sx(Number(e.estBest)).toFixed(1)+'" y1="13" x2="'+sx(Number(e.estBest)).toFixed(1)+'" y2="20"/>';
+/* ---------- evacuation routes: POE to first POD, numbered by serial ---------- */
+var MODE={air:"Air",heli:"Helicopter",sea:"Sea",land:"Overland"};
+function clip(ax,ay,bx,by,m){ /* Liang-Barsky against the frame inset by m; returns [t0,t1] or null */
+  var t0=0,t1=1,dx=bx-ax,dy=by-ay,p=[-dx,dx,-dy,dy],q=[ax-m,W-m-ax,ay-m,H-m-ay];
+  for(var i=0;i<4;i++){
+    if(p[i]===0){if(q[i]<0)return null;continue;}
+    var r=q[i]/p[i];
+    if(p[i]<0){if(r>t1)return null;if(r>t0)t0=r;}else{if(r<t0)return null;if(r<t1)t1=r;}
   }
-  if(e.mil!==null && Number(e.mil)>0)s+='<circle class="mil" cx="'+sx(Number(e.mil)).toFixed(1)+'" cy="8" r="3.2"/>';
-  [[1,"1"],[100,"100"],[10000,"10k"],[1000000,"1M"]].forEach(function(t){
-    s+='<line class="tick" x1="'+sx(t[0])+'" y1="22" x2="'+sx(t[0])+'" y2="25"/><text x="'+sx(t[0])+'" y="33" text-anchor="'+(t[0]===1?"start":(t[0]===1000000?"end":"middle"))+'">'+t[1]+'</text>';
-  });
-  return s+'</svg>';
+  return [t0,t1];
 }
+function short(n){n=n.split(",")[0].split(" (")[0];return n.length>24?n.slice(0,23)+"…":n;}
+function routeSvg(e,X,Y,x0,w,resv){
+  var many=e.routes.reduce(function(a,r){return a+r.n.length;},0)>1, s='<g class="routes">', pts={}, labels=[];
+  function lonNear(lon,ref){while(lon-ref>180)lon-=360;while(ref-lon>180)lon+=360;return lon;}
+  e.routes.forEach(function(r){
+    var ref=x0+w/2, al=lonNear(r.a.lon,ref), bl=lonNear(r.b?r.b.lon:al,al);
+    var ax=+X(al), ay=+Y(r.a.lat), bx=r.b?+X(bl):ax, by=r.b?+Y(r.b.lat):ay;
+    var dashed=!r.a.src||(r.b&&!r.b.src);
+    var c=r.b?clip(ax,ay,bx,by,7):null;
+    if(c){
+      var sx_=ax+(bx-ax)*c[0], sy_=ay+(by-ay)*c[0], ex=ax+(bx-ax)*c[1], ey=ay+(by-ay)*c[1];
+      if(c[0]>0.001)labels.push({x:sx_+(ex-sx_)*0.08,y:sy_+(ey-sy_)*0.08,t:short(r.a.name),pre:"from "});
+      var off=c[1]<0.999, L=Math.hypot(ex-sx_,ey-sy_)||1, ux=(ex-sx_)/L, uy=(ey-sy_)/L;
+      var tip=off?[ex,ey]:[ex-ux*4,ey-uy*4];
+      s+='<line class="rt m-'+r.mode+(dashed?' inf':'')+'" x1="'+sx_.toFixed(1)+'" y1="'+sy_.toFixed(1)+'" x2="'+(tip[0]-ux*5).toFixed(1)+'" y2="'+(tip[1]-uy*5).toFixed(1)+'"/>';
+      s+='<path class="ah m-'+r.mode+'" d="M'+tip[0].toFixed(1)+' '+tip[1].toFixed(1)+'L'+(tip[0]-ux*8-uy*4).toFixed(1)+' '+(tip[1]-uy*8+ux*4).toFixed(1)+'L'+(tip[0]-ux*8+uy*4).toFixed(1)+' '+(tip[1]-uy*8-ux*4).toFixed(1)+'Z"/>';
+      if(off){
+        labels.push({x:ex-ux*10,y:ey-uy*10,t:short(r.b.name)});
+      } else pts[r.b.name]={x:bx,y:by,role:"pod"};
+      if(many){
+        var f=off?0.45:0.5, nx=sx_+(ex-sx_)*f, ny=sy_+(ey-sy_)*f;
+        var lab=r.n.length>1?(r.n[0]+"–"+r.n[r.n.length-1]):String(r.n[0]);
+        var rr=lab.length>1?8.5:6.5;
+        s+='<g class="sn"><rect x="'+(nx-rr).toFixed(1)+'" y="'+(ny-6.5).toFixed(1)+'" width="'+(2*rr)+'" height="13" rx="6.5"/><text x="'+nx.toFixed(1)+'" y="'+(ny+3.4).toFixed(1)+'" text-anchor="middle">'+lab+'</text></g>';
+      }
+    }
+    if(ax>=0&&ax<=W&&ay>=0&&ay<=H)pts[r.a.name]={x:ax,y:ay,role:"poe"};
+  });
+  var boxes=[resv], out="";
+  function hit(b){return b[0]<2||b[2]>W-2||b[1]<2||b[3]>H-12||boxes.some(function(q){return b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1];});}
+  Object.keys(pts).forEach(function(n){var p=pts[n];boxes.push([p.x-5,p.y-5,p.x+5,p.y+5]);});
+  function place(x,y,t,cls,pre){
+    var tw=(t.length+(pre?2:0))*6.1, c=[[7,3.5,"start"],[-7,3.5,"end"],[0,-8,"middle"],[0,15,"middle"],[7,-7,"start"],[-7,-7,"end"],[7,14,"start"],[-7,14,"end"],[0,-19,"middle"],[0,26,"middle"]], best=null;
+    for(var i=0;i<c.length;i++){
+      var lx=x+c[i][0], ly=y+c[i][1], bx0=c[i][2]==="start"?lx:(c[i][2]==="end"?lx-tw:lx-tw/2), b=[bx0,ly-9,bx0+tw,ly+2];
+      if(!hit(b)){best=[lx,ly,c[i][2],b];break;}
+    }
+    if(!best){var a=x>W/2?"end":"start", lx2=Math.min(W-4,Math.max(4,x+(a==="end"?-7:7)));best=[lx2,Math.min(H-14,Math.max(11,y+3.5)),a,null];}
+    if(best[3])boxes.push(best[3]);
+    out+='<text class="rtl'+(cls||"")+'" x="'+best[0].toFixed(1)+'" y="'+best[1].toFixed(1)+'" text-anchor="'+best[2]+'">'+(pre||"")+esc(t)+'</text>';
+  }
+  Object.keys(pts).forEach(function(n){
+    var p=pts[n];
+    s+=p.role==="poe"?'<rect class="poe" x="'+(p.x-3.5).toFixed(1)+'" y="'+(p.y-3.5).toFixed(1)+'" width="7" height="7"/>':'<circle class="pod" cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="3.8"/>';
+    place(p.x,p.y,short(n));
+  });
+  var seen={};
+  labels.forEach(function(l){ var k=(l.pre||"")+l.t; if(seen[k])return; seen[k]=1; place(l.x,l.y,l.t," off",l.pre||"→ "); });
+  s+=out;
+  return s+'</g>';
+}
+function routeKey(e){
+  if(!e.routes||!e.routes.length)return "";
+  var s='<div class="rkey"><p class="rleg"><span class="sw sq"></span>embarkation <span class="sw ci"></span>debarkation · solid: named in a source · dashed: inferred</p><ol>';
+  e.routes.forEach(function(r){
+    var nums=r.n.length>1?(r.n[0]+"–"+r.n[r.n.length-1]):r.n[0];
+    function pt(p){return esc(p.name)+' <span class="role">'+esc(p.role)+'</span>'+(p.src?'':' <i>inferred</i>');}
+    s+='<li><b class="m-'+r.mode+'">'+nums+'</b> '+MODE[r.mode]+': '+pt(r.a)+' → '+(r.b?pt(r.b):'<i>first haven not named</i>')+(r.what?'<span class="what">'+esc(r.what)+'</span>':'')+'</li>';
+  });
+  s+='</ol>'+(e.routeNote?'<p class="rleg">'+esc(e.routeNote)+'</p>':'')+'</div>';
+  return s;
+}
+
+/* ---------- total evacuated ---------- */
 function scaleBlock(e){
   var s='<div class="scale">';
   if(e.total!==null){
@@ -262,7 +358,6 @@ function scaleBlock(e){
   }else{
     s+='<span class="big">–</span><span class="q">no total in the sources read</span>';
   }
-  s+=scaleSvg(e);
   if(e.estLow!==null && e.estHigh!==null){
     s+='<span class="q">Estimate: '+fmt(e.estLow)+' to '+fmt(e.estHigh)+(e.estBest!==null?', best '+fmt(e.estBest):'')+'</span>';
   }
@@ -290,7 +385,7 @@ function chips(e){
 }
 function card(e){
   var s='<article class="ev" id="'+e.id+'" data-g="'+group(e)+'" data-fire="'+((e.firedUpon==="Yes"||e.firedShots==="Yes")?1:0)+'" data-t="'+esc((e.country+" "+(e.op||"")+" "+e.id+" "+e.year).toLowerCase())+'">';
-  s+='<div class="side">'+mapSvg(e)+scaleBlock(e)+figs(e)+'</div><div class="body">';
+  s+='<div class="side">'+mapSvg(e)+routeKey(e)+scaleBlock(e)+figs(e)+'</div><div class="body">';
   s+='<p class="when">'+esc(e.date)+'</p><h3>'+esc(e.country)+(e.op?' <em>'+esc(e.op)+'</em>':'')+'</h3>'+chips(e);
   PARTS.forEach(function(p){s+='<p class="part"><b>'+p[1]+'.</b> '+esc(e.parts[p[0]])+'</p>';});
   if(e.staging||e.haven){s+='<p class="part"><b>Routing.</b> '+(e.staging?'Staging: '+esc(e.staging.replace(/\.$/,""))+'. ':'')+(e.haven?'Safe haven: '+esc(e.haven.replace(/\.$/,""))+'.':'')+'</p>';}
