@@ -1,6 +1,6 @@
-Checks against neo-recheck-2026-12-10-forces\events.csv
+Checks against neo-recheck-2026-12-11-uk1\events.csv
 Errors: 0
 Warnings: 0
-Document: 165 Included entries, 17 Review, 12 Excluded
-Read back: 165 entry headings; 165 ids in meta lines, each Included id exactly once: True
-Words: 76996
+Document: 151 Included entries, 17 Review, 26 Excluded
+Read back: 151 entry headings; 151 ids in meta lines, each Included id exactly once: True
+Words: 73251

@@ -20,13 +20,6 @@
   "evacuation": "The total is 6,493, a derived lower bound that includes press figures, and the sources conflict. It is made up of 3,944 departures by all means between 1 November and 20 December 1948, the last 119 Americans brought out over the Shanghai docks in late April 1949, 60 Americans aboard the liner President Wilson from Shanghai on 28 April 1949 (a press figure), and two sailings of the General Gordon from Shanghai (1,150 in May 1949 and 1,220 in September 1949). At least 679 went by US military transport (a derived lower bound). Estimate, not a sourced figure: 6,493 to 6,644, best 6,493, the high end adding the other passengers reported on the President Wilson's arrival.",
   "resolution": "The 3d Marines sailed from Shanghai on 29 April 1949 after the last evacuees left, and a residual company left Tsingtao in mid-May. Civilian sailings continued until 25 September 1949."
  },
- "res_1948_pse_jerusalem": {
-  "cause": "The 1948 Arab-Israeli war; the US Consul General in Jerusalem had been killed by sniper fire in May.",
-  "military": "Security support, not an evacuation. A provisional Marine consular guard of 13 Marines was detached from USS Kearsarge, then at Tripoli, to protect the Consulate General. One secondary source adds 42 sailors from October 1948. The sources disagree on the date: 18 July 1948 (Marine Corps chronology) or 18 June (Siegel). On 7 October 1948 the Secretary of Defense told the President he was raising the guard from 13 to 40; the table's 40 troops is that ordered strength, which includes the original 13; its arrival is not confirmed.",
-  "force": "The city was an active war zone. US forces were fired upon: a consular car was shot at on the way to Kalandia airfield on 7 August 1948. The table codes US military injuries 1 (a lower bound) from the same incident: a consular guard, not shown to be military, was wounded and is counted as US government personnel under the author's ruling. No source read reports US military deaths or shots fired by US forces; both are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation is recorded and there is no total.",
-  "resolution": "The end of the deployment is not established. A permanent Marine guard for the Consulate General was formally organised on 3 January 1949."
- },
  "add_1950_kor": {
   "cause": "North Korea invaded South Korea on 25 June 1950. With tanks massed about 17 miles north of Seoul, Ambassador Muccio decided around midnight on 25-26 June to send dependants out through Inchon.",
   "military": "Completed evacuation. Far East Air Forces flew evacuees from Kimpo and Suwon to Japan in transports, and the destroyers USS Mansfield and USS De Haven escorted the sea lift.",
@@ -519,7 +512,7 @@
  },
  "res_1988_pan_security": {
   "cause": "The Noriega crisis: US indictments of General Noriega in February 1988 were followed by street violence in Panama.",
-  "military": "Security support, not an evacuation. On 12 March 1988 the Secretary of Defense authorised a low-key security enhancement, and a second augmentation of 1,300 was announced on 1 April, bringing US forces in Panama to 12,000. About 1,970 troops were added in the two rounds, including military police, a Marine security platoon and rifle company, and Air Force base defence units. Southern Command was told to keep planning a non-permissive evacuation. The table's figure of 1,970 troops is that cumulative figure and leaves out forces already stationed in Panama.",
+  "military": "Standby, by the author's decision: a security deployment during which evacuation was planned and not carried out. On 12 March 1988 the Secretary of Defense authorised a low-key security enhancement, and a second augmentation of 1,300 was announced on 1 April, bringing US forces in Panama to 12,000. About 1,970 troops were added in the two rounds, including military police, a Marine security platoon and rifle company, and Air Force base defence units. Southern Command was told to keep planning a non-permissive evacuation. The table's figure of 1,970 troops is that cumulative figure and leaves out forces already stationed in Panama.",
   "force": "The Joint Chiefs said there was no direct threat to US citizens at the time. By the author's ruling the forces on security duty count. US forces were fired upon (disputed): Marines reported fire from a ravine at the Arraijan tank farm on 12 April 1988, which the Pentagon could not confirm. US forces fired shots: the Marines returned fire, including mortar rounds. The table codes US military deaths 1, a Marine shot by another Marine on security duty on 11 April 1988, and US military injuries 8 (a lower bound), soldiers hurt when two Army Black Hawks collided at Fort Sherman the same day; the link of the collision to the force is not shown. Both count by the author's ruling; Marines evacuated with malaria do not.",
   "evacuation": "No evacuation was ordered and there is no total.",
   "resolution": "An end date is not recorded; the reinforcement merged into the standing force in Panama."
@@ -554,7 +547,7 @@
  },
  "res_1989_phl": {
   "cause": "A coup attempt against the Aquino government in Manila in December 1989.",
-  "military": "Security support, not an evacuation. 100 Marines were sent from Subic Bay to reinforce the US Embassy. A joint task force under the 13th Air Force commander existed from 1 to 8 December 1989; two carrier groups were assigned to it and two amphibious ready groups were on alert for a possible evacuation.",
+  "military": "Standby: the embassy was reinforced and amphibious groups were on alert for a possible evacuation that was not carried out. 100 Marines were sent from Subic Bay to reinforce the US Embassy. A joint task force under the 13th Air Force commander existed from 1 to 8 December 1989; two carrier groups were assigned to it and two amphibious ready groups were on alert for a possible evacuation.",
   "force": "US military deaths 0 and injuries 0 (reported zero): the President's letter to Congress of 2 December 1989 says there were no US casualties, and no later casualty is reported before the task force ended on 8 December. No source read reports hostile fire against US forces or shots fired by them; both are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No evacuation took place and there is no total.",
   "resolution": "The task force was disestablished on 8 December 1989; the Marine reinforcement stayed several more days."
@@ -563,15 +556,8 @@
   "cause": "Civil war in Liberia. After a period of rising violence, rebel forces closed on Monrovia in mid-1990.",
   "military": "Completed (Sharp Edge). The Mediterranean amphibious ready group sailed from Toulon on 27 May 1990 and four ships were on station off Monrovia by 4 June, supporting the embassy. A two-ship force relieved them on 21 August. The table codes 11 ships involved over the operation: the first four and seven later ships, relief and replenishment ships among them. The 82d Airborne Division was alerted and not used. The table's figure of 4,200 troops is the joint task force as formed in June 1990, about 2,300 Marines and 1,900 sailors (a derived sum).",
   "force": "An uncertain security situation, in the source's words. US forces were fired upon (a documented incident). US military deaths 0 (reported zero). No source read reports US military injuries; this is coded as none by default, an assumption that is not confirmed. Whether US forces fired shots is not coded: the Liberian government alleged a US helicopter attack and the US denied it.",
-  "evacuation": "2,439 people were evacuated by US forces between 5 August 1990 and 9 January 1991 (a documented subtotal, all military-carried), through Freetown. Siegel gives 2,609. Embassy charter departures before August are not included. Estimate, not a sourced figure: 2,439 to 3,141, best 2,971, adding the charters.",
+  "evacuation": "The total is 2,609 (reported; Siegel), by the author's decision. The documented count is 2,439 people evacuated by US forces between 5 August 1990 and 9 January 1991, through Freetown, and that figure is kept as the number carried by US military transport. Embassy charter departures before August are not included. Estimate, not a sourced figure: 2,439 to 3,141, best 2,971, adding the charters.",
   "resolution": "The last dated lift was on 12 November 1990 and the operation was officially ended on 9 January 1991."
- },
- "res_1990_tcd": {
-  "cause": "Idriss Deby overthrew President Habre of Chad at the start of December 1990. The US feared Deby would move against a US-supported force of Libyan opponents of Qadhafi in N'Djamena.",
-  "military": "Completed. With Deby's agreement the US defence attache had the force disarmed, French troops gave perimeter security, and US Air Force C-141s flew the men out. The number of aircraft is not stated.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "The force was flown to Nigeria and then Zaire on about 7-8 December 1990; the table dates the start to 6 December (approximate, from a secondary report that puts it \"by December 6\"). The number of people is not recorded, so there is no total. The source is one ambassador's oral history.",
-  "resolution": "The lift was finished about 8 December 1990."
  },
  "cna_1991_som": {
   "cause": "Rebels of the United Somali Congress threatened Mogadishu from 30 December 1990 and fighting engulfed the capital.",
@@ -608,18 +594,11 @@
   "evacuation": "No evacuation by US forces took place and there is no total.",
   "resolution": "The Mengistu government fell on 21 May 1991 and the force stood down on 16 June."
  },
- "res_1991_irq_safwan": {
-  "cause": "After the Gulf War, Iraqi civilians who had fled the failed southern uprising gathered at a temporary refugee site at Safwan in US-occupied southern Iraq. They were offered sanctuary in Saudi Arabia before US forces withdrew.",
-  "military": "Completed. The Air Force assessed Safwan airfield on 26 April 1991 and flew 95 passenger flights. Army units registered, searched, fed and loaded the refugees.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "8,375 Iraqi refugees were flown from Safwan to a camp at Rafha, Saudi Arabia, from 28 April 1991 (exact). No US citizens were involved. Flagged as a refugee or mass lift.",
-  "resolution": "One list ends the airlift on 6 May 1991, ahead of the US withdrawal from southern Iraq."
- },
  "crs_1991_cod": {
   "cause": "Widespread looting and rioting broke out in Kinshasa, Zaire, in late September 1991.",
   "military": "Completed (Quick Lift). A joint task force under an Air Force general used C-141s to carry Belgian troops into Kinshasa and French troops into the Central African Republic and to bring evacuees out. US strength was 300 troops and no ships.",
   "force": "Permissive, as the task force report describes it; a secondary case narrative says the evacuation went without incident. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
-  "evacuation": "716 people were carried on US military aircraft (a documented subtotal; sources conflict), with evacuation flights on 27-28 September 1991. Air Force histories give higher rounded figures.",
+  "evacuation": "716 people were carried on US military aircraft (a documented subtotal; sources conflict), with evacuation flights on 27-28 September 1991. Air Force histories give higher rounded figures. Evacuees went to Europe; a US-chartered civil aircraft also left Brazzaville daily for the United States with non-official Americans.",
   "resolution": "The airlift ended on 4 October 1991."
  },
  "cna_1991_hti": {
@@ -633,14 +612,14 @@
   "cause": "Military officers overthrew the government of Sierra Leone at the end of April 1992.",
   "military": "Completed (Silver Anvil). A European Command special operations task force deployed on 30 April 1992 with six aircraft, staging through Senegal, and an Army Special Forces security element.",
   "force": "The security situation was described as uncertain, but the Special Operations Command history records a safe evacuation with no incidents. Under the author's ruling, such a statement is read as sourced for all four fields: US forces were not fired upon and fired no shots, with US military deaths 0 and US military injuries 0.",
-  "evacuation": "438 people were flown out on 3-4 May 1992 (reported exact; sources conflict), 260 of them Americans and 42 third-country nationals, to Senegal and Germany.",
+  "evacuation": "438 people were flown out on 3-4 May 1992 (reported exact; sources conflict), 260 of them Americans (sources conflict: press figures run from 250 to 270) and 42 third-country nationals, to Senegal and Germany.",
   "resolution": "The mission was terminated on 15 May 1992."
  },
  "cna_1992_lbr": {
   "cause": "Renewed fighting around Monrovia in October 1992. The embassy ordered a departure on 20 October.",
   "military": "Completed. Two Air Force C-130s organised by US Air Forces in Europe flew the lift. A Marine expeditionary unit and a special operations wing were alerted and not used.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "170 Americans left by charter and military aircraft over four days, with the military lift on 23-25 October 1992 (a documented subtotal). The two Air Force C-130s carried 96 of them (reported exact). The number of other nationals is not established.",
+  "evacuation": "170 Americans left by charter and military aircraft over four days (a documented subtotal). The table dates the start to 22 October 1992, when about 70 left for Ivory Coast on a US-chartered Air Ivoire flight (a wire report); the military lift ran on 23-25 October. The two Air Force C-130s carried 96 of them (reported exact). The number of other nationals is not established.",
   "resolution": "The military lift ended on 25 October 1992."
  },
  "cna_1992_tjk": {
@@ -797,13 +776,6 @@
   "evacuation": "Casualties were flown to Germany on about 9 and 10 August 1998. No count is recorded and there is no total. One source describes the response as medical and security assistance, so how far it was an evacuation of noncombatants is not settled.",
   "resolution": "One list ends the response on 18 October 1998."
  },
- "res_1998_tza": {
-  "cause": "The bombing of the US Embassy in Dar es Salaam on 7 August 1998.",
-  "military": "Security support, not an evacuation. A US military security team reinforced the embassy, arriving on 8 August 1998 by the presidential letter.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation is recorded and there is no total.",
-  "resolution": "The end of the deployment is not established."
- },
  "cna_1998_cod": {
   "cause": "The second Congo war, which began in August 1998.",
   "military": "Standby only (Autumn Shelter). USS Saipan with Marines of the 22d Marine Expeditionary Unit and one other amphibious ship (two ships) stood by.",
@@ -817,13 +789,6 @@
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No source says anyone was evacuated by US forces; one list records the plan as not executed. There is no total.",
   "resolution": "The plan is listed for 14 to 23 August 1998. The embassy security deployment is the next entry."
- },
- "res_1998_alb_security": {
-  "cause": "The same threat to the Tirana embassy. The State Department drew down embassy personnel.",
-  "military": "Security support (Resolve Resolute). About 200 Marines of the 22d Marine Expeditionary Unit and 10 Navy SEALs were put ashore at the embassy housing complex on 16 August 1998; all but 50 Marines were back aboard by 17 August.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation by US forces is recorded and there is no total.",
-  "resolution": "One list ends the security mission on 15 November 1998; this is not confirmed by a narrative source."
  },
  "crs_1998_lbr": {
   "cause": "Fighting in Monrovia in September 1998 between government forces and supporters of a faction leader, Roosevelt Johnson, who took refuge at the US Embassy.",
@@ -848,7 +813,7 @@
  },
  "res_1999_mkd": {
   "cause": "The Kosovo crisis of 1999 raised the threat to the US Embassy in Skopje.",
-  "military": "Security support, not an evacuation. A presidential letter authorised a combat-equipped Marine unit of about 100 from USS Nassau to reinforce the embassy.",
+  "military": "Standby, by the author's decision: an embassy reinforcement with an amphibious group offshore; no evacuation was carried out. A presidential letter authorised a combat-equipped Marine unit of about 100 from USS Nassau to reinforce the embassy.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No evacuation is recorded and there is no total.",
   "resolution": "The dates of arrival and withdrawal are not established."
@@ -901,20 +866,6 @@
   "force": "Hostile on the facts described: US forces were fired upon (a documented incident). No source read reports US military deaths, injuries or shots fired by US forces; these are coded as none by default, an assumption that is not confirmed. Between 17 and 44 Marines were evacuated with malaria; by the author's ruling disease is noted but not counted.",
   "evacuation": "At least 41 people were flown out by the helicopters (a lower bound): 23 on 21 July 2003 and 18 a few days later. The 41 are coded as carried by US military transport.",
   "resolution": "The ships left the coast between 28 September and about 1 October 2003; 55 Marines stayed on at the embassy."
- },
- "res_2003_bol": {
-  "cause": "The unrest in Bolivia of October 2003 that led to the resignation of President Sanchez de Lozada.",
-  "military": "Security support. Southern Command sent an assessment team of fewer than six military experts to La Paz on about 17 October 2003 to advise the embassy on protecting US lives and property; it travelled on commercial flights.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No military carriage is documented and there is no total.",
-  "resolution": "The end of the team's visit is not recorded."
- },
- "crs_2004_hti": {
-  "cause": "The armed rebellion against the Aristide government in February 2004.",
-  "military": "Security support, not an evacuation. On 23 February 2004 a security force of about 55 (the recorded figure; press accounts say about 50 Marines) was sent to Port-au-Prince to strengthen embassy security and protect American citizens and property; a four-man Southern Command assessment team was already there.",
-  "force": "Uncertain to hostile on the facts described: armed crowds, roadblocks and shootings. No source read reports US military deaths, injuries or hostile fire against US forces; these are coded as none by default, an assumption that is not confirmed. Whether US forces fired shots is not coded: Marines of the Multinational Interim Force shot an armed Haitian, but that was the wider force, and whether it counts is open with the author.",
-  "evacuation": "No evacuation by the force is recorded and there is no total.",
-  "resolution": "The end of the deployment is not established; a wider intervention followed and is not part of this event."
  },
  "res_2004_bhr": {
   "cause": "A security threat in Bahrain in mid-2004. On 2 July the Secretary of Defense approved the mandatory departure of eligible family members and non-emergency Defense personnel.",
@@ -979,13 +930,6 @@
   "evacuation": "The C-17 carried evacuees to Germany on 12 September 2012. No count is assigned and there is no total.",
   "resolution": "The end of the security deployment is not established."
  },
- "res_2012_yem": {
-  "cause": "Threats against the US Embassy in Sanaa in September 2012, during the regional protests of that month.",
-  "military": "Security support, not an evacuation. A Marine security team was on the ground at the embassy by 13-14 September 2012. The table's figure of about 50 troops is the second security team on arrival.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation is recorded and there is no total.",
-  "resolution": "The embassy security force reported to Congress from September 2012 left when the embassy closed in February 2015; whether the same unit was present throughout is not stated."
- },
  "res_2012_caf": {
   "cause": "A rebel advance on Bangui in December 2012.",
   "military": "Completed. Two C-146 aircraft carried the evacuees, and about 50 personnel deployed to Chad from 27 to 29 December 2012 as a standby response force.",
@@ -995,7 +939,7 @@
  },
  "res_2013_lby": {
   "cause": "Militias besieged government ministries in Tripoli in May 2013. The State Department ordered non-emergency staff to leave, confirmed on 10 May.",
-  "military": "Security support. An element of the new Marine crisis-response force moved from Moron, Spain, to Sigonella, Italy, by about 13 May 2013, and about 30 additional US forces deployed to Libya on 17 May to support the security of US personnel.",
+  "military": "Standby: the Pentagon said the forces were positioned to protect diplomats or help evacuate them if necessary. An element of the new Marine crisis-response force moved from Moron, Spain, to Sigonella, Italy, by about 13 May 2013, and about 30 additional US forces deployed to Libya on 17 May to support the security of US personnel.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No evacuation by US forces is recorded and there is no total.",
   "resolution": "The end of the deployment is not established."
@@ -1028,13 +972,6 @@
   "evacuation": "At least 1,190 people by 3 January 2014 on military and chartered aircraft (a derived lower bound): more than 440 Americans and more than 750 others. The first lift took 120 embassy personnel to Nairobi.",
   "resolution": "The last documented military lift was on 3 January 2014; the end of the embassy security deployment is not established."
  },
- "res_2014_ukr": {
-  "cause": "The violence in Kyiv in February 2014.",
-  "military": "Security support, not an evacuation. The State Department confirmed on 25 February 2014 that it had slightly augmented the Marine Security Guard force at the embassy; the press reported nine Marines.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation involving US forces was found and there is no total.",
-  "resolution": "Arrival and withdrawal dates are not established."
- },
  "res_2014_lby": {
   "cause": "Militia fighting in Tripoli near the US Embassy in July 2014.",
   "military": "Completed, as a military-assisted departure. The Marine crisis-response force had been postured at Sigonella since May 2014; the table codes about 250 troops, the Marines at Sigonella on 20 May (nearly 200 had moved there on 13 May), not counting the embassy's security Marines. On 26 July Marines escorted the embassy convoy overland, with Air Force F-16s and other aircraft overhead.",
@@ -1044,17 +981,10 @@
  },
  "crs_2014_irq": {
   "cause": "The Islamic State offensive in Iraq in June 2014 threatened Baghdad.",
-  "military": "Security support, not an evacuation. Up to 275 personnel deployed from 15 June 2014 for embassy and airport security, with further tranches of 200 on 30 June and 350 on 2 September; the table records 820 troops, an ordered figure whose arrival is not confirmed. USS Mesa Verde with MV-22s was detached to support.",
+  "military": "Standby, with civilian departures recorded: military airlift stood by while the State Department moved staff by commercial, charter and its own aircraft. Up to 275 personnel deployed from 15 June 2014 for embassy and airport security, with further tranches of 200 on 30 June and 350 on 2 September; the table records 820 troops, an ordered figure whose arrival is not confirmed. USS Mesa Verde with MV-22s was detached to support.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "No evacuation by the force is stated and there is no total.",
   "resolution": "No termination date is recorded."
- },
- "res_2014_caf": {
-  "cause": "The reopening of the US Embassy in Bangui, closed since the December 2012 evacuation.",
-  "military": "Security support. About 20 US personnel (the recorded figure) deployed to the Central African Republic on 10 September 2014 to protect the embassy while it resumed operations. The unit is not named in the sources read.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation took place and there is no total.",
-  "resolution": "The force left in January 2015 when replaced by an augmented security guard detachment."
  },
  "res_2015_yem": {
   "cause": "Houthi forces took control of Sanaa in January 2015.",
@@ -1065,7 +995,7 @@
  },
  "res_2015_bdi": {
   "cause": "Election violence in Burundi from April 2015 and a coup attempt on 13 May.",
-  "military": "Security support. A Marine Security Guard augmentation unit reinforced the embassy in Bujumbura in spring 2015; the only dated evidence shows Marines arriving on 2 June.",
+  "military": "Security support, with an evacuation flight recorded. A Marine Security Guard augmentation unit reinforced the embassy in Bujumbura in spring 2015; the only dated evidence shows Marines arriving on 2 June.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "The State Department chartered three commercial flights on 17 May 2015 that carried about 20 US citizens and several other foreigners to Kigali, Rwanda. The 20 are coded as Americans evacuated (approximate). No US military aircraft was used and the row has no total.",
   "resolution": "The unit was still at the embassy in August 2015."
@@ -1084,40 +1014,12 @@
   "evacuation": "29 embassy personnel were flown to Uganda on the documented July lift (a documented subtotal). A total for the whole response is unknown.",
   "resolution": "The mission ended in late January 2017."
  },
- "res_2018_hti": {
-  "cause": "Violent protests over a fuel-price rise in Haiti in July 2018.",
-  "military": "Security support. Thirteen Marines of the Marine Security Augmentation Unit were sent to the embassy in Port-au-Prince at the request of diplomats, in place by 11 July 2018. Press sourcing only.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation by US forces took place and there is no total.",
-  "resolution": "An end date was not found."
- },
  "res_2019_cod_gabon": {
   "cause": "Fear of violence in Kinshasa after the elections of 30 December 2018 in the Democratic Republic of the Congo.",
   "military": "Standby only. About 80 troops of the East Africa Response Force flew from Djibouti to Libreville, Gabon, on 2 January 2019 to be in position to support the security of US citizens and diplomatic facilities.",
   "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
   "evacuation": "The violence did not occur and the force never entered the country. There is no total.",
   "resolution": "The force returned to Djibouti by 26 January 2019."
- },
- "res_2019_hti": {
-  "cause": "Protests against President Moise from 7 February 2019; the State Department ordered non-emergency staff and families to leave.",
-  "military": "Security support. About 10 additional Marines were sent to the embassy in Port-au-Prince, reported on 15 February 2019. Press citing unnamed officials only.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation by US forces was found and there is no total.",
-  "resolution": "Dates are not established."
- },
- "res_2019_irq": {
-  "cause": "Militia members and supporters attacked the US Embassy compound in Baghdad on 31 December 2019.",
-  "military": "Security support, not an evacuation. About 100 Marines of a crisis-response task force were flown in from Kuwait by MV-22 the same day.",
-  "force": "The compound's perimeter facilities were damaged. US forces were fired upon: the embassy compound was hit by mortars or rockets on the night of 26 January 2020. The table codes US military injuries 1 from that attack: one US national, not military, was slightly injured and returned to work; the Central Command commander said no service members were hurt. US forces fired shots, tear gas only: American guards fired tear gas at the embassy on 31 December 2019, and tear gas counts under the author's ruling. No source read reports US military deaths; this is coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation is inferred and there is no total.",
-  "resolution": "The reinforcement was still in place on 31 January 2020; its end is not established."
- },
- "res_2021_hti": {
-  "cause": "The assassination of President Moise on 7 July 2021.",
-  "military": "Security support. President Biden said on 15 July 2021 that the United States was only sending Marines to the embassy to make sure it was secure. The unit, number and dates are not established.",
-  "force": "No source read reports US military deaths, injuries, hostile fire against US forces or shots fired by them; all four are coded as none by default, an assumption that is not confirmed.",
-  "evacuation": "No evacuation took place and there is no total.",
-  "resolution": "Not recorded in the sources read."
  },
  "crs_2021_afg": {
   "cause": "The Taliban took over Afghanistan as the US military withdrawal was ending and entered Kabul on 15 August 2021.",

@@ -19,10 +19,10 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BUILD = "neo-recheck-2026-12-10-forces"
+BUILD = "neo-recheck-2026-12-11-uk1"
 EVENTS = os.path.join(HERE, "..", BUILD, "events.csv")
 OUT = os.path.join(HERE, "NEO_evacuations_chronology.docx")
-DOC_DATE = "10 December 2026"
+DOC_DATE = "11 December 2026"
 
 # Events with no start date in the table columns, or whose table date needs a qualifier
 # in the heading: (sort key, heading text). The dates come from the row's own notes.

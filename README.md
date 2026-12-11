@@ -3,7 +3,7 @@
 ## Chronology of evacuations
 
 `chronology/` holds a chronological summary of each event in the event table
-(build of 10 December 2026: 165 included events, 17 under review, 12 excluded).
+(build of 10 December 2026: 151 included events, 17 under review, 26 excluded).
 Each entry gives the cause, the military involvement, casualties and force
 used, the evacuation itself, the resolution, what officials were concerned
 about, what complications arose, and the routes evacuees were moved on.
